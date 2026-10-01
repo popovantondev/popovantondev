@@ -774,5 +774,18 @@
       "downloads": [],
       "checksums": []
     }
-  ]
+  ],
+  "catalog_icons": {
+    "TelegramMediaSender": "assets/app-icons/TelegramMediaSender.svg",
+    "AnkiSound": "assets/app-icons/AnkiSound.png",
+    "LectureTranslate": "assets/app-icons/LectureTranslate.png",
+    "SRTtoSound": "assets/app-icons/SRTtoSound.png",
+    "LectureMerge": "assets/app-icons/LectureMerge.png",
+    "Kaktus-Backup-Sync": "assets/app-icons/Kaktus-Backup-Sync.png",
+    "HotspotControl": "assets/app-icons/HotspotControl.ico",
+    "MegaProg": "assets/app-icons/MegaProg.svg",
+    "AppD": "assets/app-icons/AppD.png",
+    "appc": "assets/app-icons/appc.png",
+    "AppF": "assets/app-icons/AppF.svg"
+  }
 }
