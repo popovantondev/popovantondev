@@ -38,6 +38,7 @@ I build desktop tools for studying, working with media and managing everyday tas
 | [AppD](https://github.com/popovantondev/AppD) | Windows 11 · x64<br>Preview 2.4 | [Download](https://github.com/popovantondev/AppD/releases/tag/v2.4) · [User guide](https://popovantondev.github.io/AppD/Guide-en.html) · [Report a problem](https://github.com/popovantondev/AppD/issues/new/choose) |
 | [AppF](https://github.com/popovantondev/AppF) | macOS 13+ · Apple Silicon<br>Source only 0.1.0 | [Source](https://github.com/popovantondev/AppF) · [User guide](https://popovantondev.github.io/AppF/Guide-en.html) · [Report a problem](https://github.com/popovantondev/AppF/issues/new/choose) |
 | [AppC](https://github.com/popovantondev/appc) | macOS 15+ · Apple Silicon<br>Source only 5.5.0 | [Source](https://github.com/popovantondev/appc) · [User guide](https://popovantondev.github.io/appc/Guide-en.html) · [Report a problem](https://github.com/popovantondev/appc/issues/new/choose) |
+| [GitHubSync](https://github.com/popovantondev/GitHubSync) | Windows 10/11 · x64<br>Release 1.5.3 | [Download](https://github.com/popovantondev/GitHubSync/releases/tag/v1.5.3) · [User guide](https://popovantondev.github.io/GitHubSync/Guide-en.html) · [Report a problem](https://github.com/popovantondev/GitHubSync/issues/new/choose) |
 
 ## Interface previews
 
