@@ -38,6 +38,7 @@ Ich entwickle Desktop-Anwendungen fürs Lernen, für Medien und für alltäglich
 | [AppD](https://github.com/popovantondev/AppD) | Windows 11 · x64<br>Vorabversion 2.4 | [Herunterladen](https://github.com/popovantondev/AppD/releases/tag/v2.4) · [Anleitung](https://popovantondev.github.io/AppD/Guide-de.html) · [Fehler melden](https://github.com/popovantondev/AppD/issues/new/choose) |
 | [AppF](https://github.com/popovantondev/AppF) | macOS 13+ · Apple Silicon<br>Nur Quellcode 0.1.0 | [Quellcode](https://github.com/popovantondev/AppF) · [Anleitung](https://popovantondev.github.io/AppF/Guide-de.html) · [Fehler melden](https://github.com/popovantondev/AppF/issues/new/choose) |
 | [AppC](https://github.com/popovantondev/appc) | macOS 15+ · Apple Silicon<br>Nur Quellcode 5.5.0 | [Quellcode](https://github.com/popovantondev/appc) · [Anleitung](https://popovantondev.github.io/appc/Guide-de.html) · [Fehler melden](https://github.com/popovantondev/appc/issues/new/choose) |
+| [GitHubSync](https://github.com/popovantondev/GitHubSync) | Windows 10/11 · x64<br>Release 1.5.3 | [Herunterladen](https://github.com/popovantondev/GitHubSync/releases/tag/v1.5.3) · [Anleitung](https://popovantondev.github.io/GitHubSync/Guide-de.html) · [Fehler melden](https://github.com/popovantondev/GitHubSync/issues/new/choose) |
 
 ## Oberflächen ansehen
 
