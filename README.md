@@ -40,6 +40,7 @@ I build desktop tools for studying, working with media and managing everyday tas
 | [AppC](https://github.com/popovantondev/appc) | macOS 15+ · Apple Silicon<br>Source only 5.5.0 | [Source](https://github.com/popovantondev/appc) · [User guide](https://popovantondev.github.io/appc/Guide-en.html) · [Report a problem](https://github.com/popovantondev/appc/issues/new/choose) |
 | [GitHubSync](https://github.com/popovantondev/GitHubSync) | Windows 10/11 · x64<br>Release 1.5.3 | [Download](https://github.com/popovantondev/GitHubSync/releases/tag/v1.5.3) · [User guide](https://popovantondev.github.io/GitHubSync/Guide-en.html) · [Report a problem](https://github.com/popovantondev/GitHubSync/issues/new/choose) |
 | [Virtual Piano Arranger](https://github.com/popovantondev/VirtualPianoArranger) | Windows · x64<br>Preview 0.1.0-preview.1 | [Download](https://github.com/popovantondev/VirtualPianoArranger/releases/tag/v0.1.0-preview.1) · [User guide](https://popovantondev.github.io/VirtualPianoArranger/Guide-en.html) · [Report a problem](https://github.com/popovantondev/VirtualPianoArranger/issues/new) |
+| [AppB](https://github.com/popovantondev/AppB) | Windows 11 · x64<br>Preview 3.0.5 | [Download](https://github.com/popovantondev/AppB/releases/tag/v3.0.5) · [User guide](https://popovantondev.github.io/AppB/Guide-en.html) · [Report a problem](https://github.com/popovantondev/AppB/issues/new/choose) |
 
 ## Interface previews
 

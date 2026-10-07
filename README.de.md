@@ -40,6 +40,7 @@ Ich entwickle Desktop-Anwendungen fürs Lernen, für Medien und für alltäglich
 | [AppC](https://github.com/popovantondev/appc) | macOS 15+ · Apple Silicon<br>Nur Quellcode 5.5.0 | [Quellcode](https://github.com/popovantondev/appc) · [Anleitung](https://popovantondev.github.io/appc/Guide-de.html) · [Fehler melden](https://github.com/popovantondev/appc/issues/new/choose) |
 | [GitHubSync](https://github.com/popovantondev/GitHubSync) | Windows 10/11 · x64<br>Release 1.5.3 | [Herunterladen](https://github.com/popovantondev/GitHubSync/releases/tag/v1.5.3) · [Anleitung](https://popovantondev.github.io/GitHubSync/Guide-de.html) · [Fehler melden](https://github.com/popovantondev/GitHubSync/issues/new/choose) |
 | [Virtual Piano Arranger](https://github.com/popovantondev/VirtualPianoArranger) | Windows · x64<br>Vorabversion 0.1.0-preview.1 | [Herunterladen](https://github.com/popovantondev/VirtualPianoArranger/releases/tag/v0.1.0-preview.1) · [Anleitung](https://popovantondev.github.io/VirtualPianoArranger/Guide-de.html) · [Fehler melden](https://github.com/popovantondev/VirtualPianoArranger/issues/new) |
+| [AppB](https://github.com/popovantondev/AppB) | Windows 11 · x64<br>Vorabversion 3.0.5 | [Herunterladen](https://github.com/popovantondev/AppB/releases/tag/v3.0.5) · [Anleitung](https://popovantondev.github.io/AppB/Guide-de.html) · [Fehler melden](https://github.com/popovantondev/AppB/issues/new/choose) |
 
 ## Oberflächen ansehen
 
