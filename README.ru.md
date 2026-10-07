@@ -39,6 +39,7 @@
 | [AppF](https://github.com/popovantondev/AppF) | macOS 13+ · Apple Silicon<br>Только исходники 0.1.0 | [Исходники](https://github.com/popovantondev/AppF) · [Инструкция](https://popovantondev.github.io/AppF/Guide-ru.html) · [Сообщить об ошибке](https://github.com/popovantondev/AppF/issues/new/choose) |
 | [AppC](https://github.com/popovantondev/appc) | macOS 15+ · Apple Silicon<br>Только исходники 5.5.0 | [Исходники](https://github.com/popovantondev/appc) · [Инструкция](https://popovantondev.github.io/appc/Guide-ru.html) · [Сообщить об ошибке](https://github.com/popovantondev/appc/issues/new/choose) |
 | [GitHubSync](https://github.com/popovantondev/GitHubSync) | Windows 10/11 · x64<br>Выпуск 1.5.3 | [Скачать](https://github.com/popovantondev/GitHubSync/releases/tag/v1.5.3) · [Инструкция](https://popovantondev.github.io/GitHubSync/Guide-ru.html) · [Сообщить об ошибке](https://github.com/popovantondev/GitHubSync/issues/new/choose) |
+| [Virtual Piano Arranger](https://github.com/popovantondev/VirtualPianoArranger) | Windows · x64<br>Предварительный выпуск 0.1.0-preview.1 | [Скачать](https://github.com/popovantondev/VirtualPianoArranger/releases/tag/v0.1.0-preview.1) · [Инструкция](https://popovantondev.github.io/VirtualPianoArranger/Guide-ru.html) · [Сообщить об ошибке](https://github.com/popovantondev/VirtualPianoArranger/issues/new) |
 
 ## Посмотреть интерфейсы
 
