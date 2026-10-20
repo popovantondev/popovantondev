@@ -7,6 +7,10 @@ I build desktop tools for studying, working with media and managing everyday tas
 **[→ Browse applications & guides](https://popovantondev.github.io/popovantondev/index.html)**
 
 ## Featured applications
+[![Try PeakMP3 in your browser](assets/peakmp3-demo-en.svg)](https://popovantondev.github.io/PeakMP3/index-en.html#demo)
+
+**[▶ Try PeakMP3 in your browser](https://popovantondev.github.io/PeakMP3/index-en.html#demo)**
+
 
 <table>
 <tr>
@@ -43,7 +47,8 @@ I build desktop tools for studying, working with media and managing everyday tas
 | [Virtual Piano Arranger](https://github.com/popovantondev/VirtualPianoArranger) | Windows · x64<br>Preview 0.1.0-preview.1 | [Download](https://github.com/popovantondev/VirtualPianoArranger/releases/tag/v0.1.0-preview.1) · [User guide](https://popovantondev.github.io/VirtualPianoArranger/Guide-en.html) · [Report a problem](https://github.com/popovantondev/VirtualPianoArranger/issues/new) |
 | [AppB](https://github.com/popovantondev/AppB) | Windows 11 · x64<br>Preview 3.0.5 | [Download](https://github.com/popovantondev/AppB/releases/tag/v3.0.5) · [User guide](https://popovantondev.github.io/AppB/Guide-en.html) · [Report a problem](https://github.com/popovantondev/AppB/issues/new/choose) |
 | [AppH](https://github.com/popovantondev/AppH) | Microsoft Edge · Windows<br>Source only 1.7.8 | [Source](https://github.com/popovantondev/AppH) · [User guide](https://popovantondev.github.io/AppH/Guide-en.html) · [Report a problem](https://github.com/popovantondev/AppH/issues/new) |
-| [AppE + PeakMP3](https://github.com/popovantondev/AppE) | Windows 7 SP1 / 10 / 11 · x86 / x64<br>Preview 2.6.0 | [Download](https://github.com/popovantondev/AppE/releases/tag/v2.6.0) · [User guide](https://popovantondev.github.io/AppE/Guide-en.html) · [Report a problem](https://github.com/popovantondev/AppE/issues/new/choose) |
+| [AppE](https://github.com/popovantondev/AppE) | Windows 7 SP1 / 10 / 11 · x86 / x64<br>Preview 2.6.0 | [Download](https://github.com/popovantondev/AppE/releases/tag/v2.6.0) · [Website](https://popovantondev.github.io/AppE/index-en.html) · [User guide](https://popovantondev.github.io/AppE/Guide-en.html) · [Report a problem](https://github.com/popovantondev/AppE/issues/new/choose) |
+| [PeakMP3](https://github.com/popovantondev/PeakMP3) | Windows 7 SP1 / 10 / 11 · x86 / x64<br>Preview 0.16.0 | [Download](https://github.com/popovantondev/AppE/releases/tag/v2.6.0) · [Website](https://popovantondev.github.io/PeakMP3/index-en.html) · [Try in browser](https://popovantondev.github.io/PeakMP3/index-en.html#demo) · [User guide](https://popovantondev.github.io/PeakMP3/Guide-en.html) · [Report a problem](https://github.com/popovantondev/PeakMP3/issues/new) |
 
 ## Interface previews
 
