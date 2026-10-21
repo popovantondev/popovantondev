@@ -1454,5 +1454,97 @@
     "AppH": "assets/app-icons/AppH.png",
     "AppE": "assets/app-icons/AppE.png",
     "PeakMP3": "assets/app-icons/PeakMP3.svg"
+  },
+  "catalog_websites": {
+    "AppA": {
+      "ru": "https://popovantondev.github.io/AppA/index-ru.html",
+      "de": "https://popovantondev.github.io/AppA/index-de.html",
+      "en": "https://popovantondev.github.io/AppA/index-en.html"
+    },
+    "TelegramMediaSender": {
+      "ru": "https://popovantondev.github.io/TelegramMediaSender/index.html",
+      "de": "https://popovantondev.github.io/TelegramMediaSender/index.html",
+      "en": "https://popovantondev.github.io/TelegramMediaSender/index.html"
+    },
+    "AnkiSound": {
+      "ru": "https://popovantondev.github.io/AnkiSound/index.html",
+      "de": "https://popovantondev.github.io/AnkiSound/index.html",
+      "en": "https://popovantondev.github.io/AnkiSound/index.html"
+    },
+    "LectureTranslate": {
+      "ru": "https://popovantondev.github.io/LectureTranslate/index.html",
+      "de": "https://popovantondev.github.io/LectureTranslate/index.html",
+      "en": "https://popovantondev.github.io/LectureTranslate/index.html"
+    },
+    "SRTtoSound": {
+      "ru": "https://popovantondev.github.io/SRTtoSound/index.html",
+      "de": "https://popovantondev.github.io/SRTtoSound/index.html",
+      "en": "https://popovantondev.github.io/SRTtoSound/index.html"
+    },
+    "LectureMerge": {
+      "ru": "https://popovantondev.github.io/LectureMerge/index.html",
+      "de": "https://popovantondev.github.io/LectureMerge/index.html",
+      "en": "https://popovantondev.github.io/LectureMerge/index.html"
+    },
+    "Kaktus-Backup-Sync": {
+      "ru": "https://popovantondev.github.io/Kaktus-Backup-Sync/index.html",
+      "de": "https://popovantondev.github.io/Kaktus-Backup-Sync/index.html",
+      "en": "https://popovantondev.github.io/Kaktus-Backup-Sync/index.html"
+    },
+    "HotspotControl": {
+      "ru": "https://popovantondev.github.io/HotspotControl/index.html",
+      "de": "https://popovantondev.github.io/HotspotControl/index.html",
+      "en": "https://popovantondev.github.io/HotspotControl/index.html"
+    },
+    "MegaProg": {
+      "ru": "https://popovantondev.github.io/MegaProg/index.html",
+      "de": "https://popovantondev.github.io/MegaProg/index.html",
+      "en": "https://popovantondev.github.io/MegaProg/index.html"
+    },
+    "AppD": {
+      "ru": "https://popovantondev.github.io/AppD/index.html",
+      "de": "https://popovantondev.github.io/AppD/index.html",
+      "en": "https://popovantondev.github.io/AppD/index.html"
+    },
+    "AppF": {
+      "ru": "https://popovantondev.github.io/AppF/index.html",
+      "de": "https://popovantondev.github.io/AppF/index.html",
+      "en": "https://popovantondev.github.io/AppF/index.html"
+    },
+    "appc": {
+      "ru": "https://popovantondev.github.io/appc/index.html",
+      "de": "https://popovantondev.github.io/appc/index.html",
+      "en": "https://popovantondev.github.io/appc/index.html"
+    },
+    "GitHubSync": {
+      "ru": "https://popovantondev.github.io/GitHubSync/index.html",
+      "de": "https://popovantondev.github.io/GitHubSync/index.html",
+      "en": "https://popovantondev.github.io/GitHubSync/index.html"
+    },
+    "VirtualPianoArranger": {
+      "ru": "https://popovantondev.github.io/VirtualPianoArranger/index.html",
+      "de": "https://popovantondev.github.io/VirtualPianoArranger/index.html",
+      "en": "https://popovantondev.github.io/VirtualPianoArranger/index.html"
+    },
+    "AppB": {
+      "ru": "https://popovantondev.github.io/AppB/index-ru.html",
+      "de": "https://popovantondev.github.io/AppB/index-de.html",
+      "en": "https://popovantondev.github.io/AppB/index-en.html"
+    },
+    "AppH": {
+      "ru": "https://popovantondev.github.io/AppH/index-ru.html",
+      "de": "https://popovantondev.github.io/AppH/index-de.html",
+      "en": "https://popovantondev.github.io/AppH/index-en.html"
+    },
+    "AppE": {
+      "ru": "https://popovantondev.github.io/AppE/index-ru.html",
+      "de": "https://popovantondev.github.io/AppE/index-de.html",
+      "en": "https://popovantondev.github.io/AppE/index-en.html"
+    },
+    "PeakMP3": {
+      "ru": "https://popovantondev.github.io/PeakMP3/index-ru.html",
+      "de": "https://popovantondev.github.io/PeakMP3/index-de.html",
+      "en": "https://popovantondev.github.io/PeakMP3/index-en.html"
+    }
   }
 }
