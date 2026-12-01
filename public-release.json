@@ -1174,26 +1174,26 @@
       "schema_version": 1,
       "name": "Quick Answer",
       "repo": "QuickAnswer",
-      "version": "1.8.3",
+      "version": "1.8.4",
       "platform": "Edge · Chrome · Windows",
       "status": "release",
-      "tag": "v1.8.3",
+      "tag": "v1.8.4",
       "source_url": "https://github.com/popovantondev/QuickAnswer",
-      "release_url": "https://github.com/popovantondev/QuickAnswer/releases/tag/v1.8.3",
+      "release_url": "https://github.com/popovantondev/QuickAnswer/releases/tag/v1.8.4",
       "description": {
-        "ru": "Расширение 1.8.3 для Edge и Chrome: Groq, Gemini, а также ChatGPT и Claude Haiku через локальный мост по подписке. Desktop 0.1 — неиспытанные исходники, EXE нет.",
-        "de": "Erweiterung 1.8.3 für Edge und Chrome: Groq, Gemini sowie ChatGPT und Claude Haiku über eine lokale Bridge per Abo. Desktop 0.1 ist ungetesteter Quellcode, keine EXE.",
-        "en": "Extension 1.8.3 for Edge and Chrome: Groq, Gemini, plus ChatGPT and Claude Haiku through a local bridge on your subscription. Desktop 0.1 is untested source; no EXE."
+        "ru": "Расширение 1.8.4 для Edge и Chrome (Groq, Gemini, ChatGPT и Claude Haiku через локальный мост) и Quick Answer Desktop 0.2 — программа для Windows в трее: те же модели и клавиши в любом окне.",
+        "de": "Erweiterung 1.8.4 für Edge und Chrome (Groq, Gemini, ChatGPT und Claude Haiku über eine lokale Bridge) und Quick Answer Desktop 0.2, ein Windows-Programm im Infobereich: dieselben Modelle und Tasten in jedem Fenster.",
+        "en": "Extension 1.8.4 for Edge and Chrome (Groq, Gemini, ChatGPT and Claude Haiku through a local bridge) and Quick Answer Desktop 0.2, a Windows tray program with the same models and keys in any window."
       },
       "requirements": {
-        "ru": "Microsoft Edge или Google Chrome, распакованное расширение и собственные ключи Groq/Gemini. Для ChatGPT и Claude Haiku — Node.js, Codex CLI или Claude Code с входом по подписке и локальный мост. Desktop: Windows 10/11, PowerShell 5.1; запуск не проверен. Вопросы и снимки отправляются провайдеру.",
-        "de": "Microsoft Edge oder Google Chrome, entpackte Erweiterung und eigene Groq/Gemini-Schlüssel. Für ChatGPT und Claude Haiku: Node.js, Codex CLI bzw. Claude Code mit Abo-Anmeldung und die lokale Bridge. Desktop: Windows 10/11, PowerShell 5.1; Start ungeprüft. Fragen und Bilder gehen an den Anbieter.",
-        "en": "Microsoft Edge or Google Chrome, the unpacked extension and your own Groq/Gemini keys. For ChatGPT and Claude Haiku: Node.js, Codex CLI or Claude Code signed in with your subscription, and the local bridge. Desktop: Windows 10/11, PowerShell 5.1; launch untested. Questions and images go to the provider."
+        "ru": "Microsoft Edge или Google Chrome, распакованное расширение и собственные ключи Groq/Gemini. Для ChatGPT и Claude Haiku — Node.js, Codex CLI или Claude Code с входом по подписке и локальный мост. Desktop: Windows 10/11 с .NET Framework 4.8, без установки; EXE не подписан. Вопросы и снимки отправляются провайдеру.",
+        "de": "Microsoft Edge oder Google Chrome, entpackte Erweiterung und eigene Groq/Gemini-Schlüssel. Für ChatGPT und Claude Haiku: Node.js, Codex CLI bzw. Claude Code mit Abo-Anmeldung und die lokale Bridge. Desktop: Windows 10/11 mit .NET Framework 4.8, ohne Installation; EXE nicht signiert. Fragen und Bilder gehen an den Anbieter.",
+        "en": "Microsoft Edge or Google Chrome, the unpacked extension and your own Groq/Gemini keys. For ChatGPT and Claude Haiku: Node.js, Codex CLI or Claude Code signed in with your subscription, and the local bridge. Desktop: Windows 10/11 with .NET Framework 4.8, no installation; the EXE is unsigned. Questions and images go to the provider."
       },
       "start": {
-        "ru": "Скачайте QuickAnswer-Extension-1.8.3.zip, распакуйте и загрузите папку edge-quick-answer через edge://extensions или chrome://extensions (режим разработчика). Проверьте SHA-256.",
-        "de": "QuickAnswer-Extension-1.8.3.zip laden, entpacken und den Ordner edge-quick-answer unter edge://extensions oder chrome://extensions (Entwicklermodus) laden. SHA-256 prüfen.",
-        "en": "Download QuickAnswer-Extension-1.8.3.zip, extract it and load the edge-quick-answer folder at edge://extensions or chrome://extensions (Developer mode). Verify SHA-256."
+        "ru": "Скачайте QuickAnswer-Extension-1.8.4.zip, распакуйте и загрузите папку edge-quick-answer через edge://extensions или chrome://extensions (режим разработчика). Программа: QuickAnswerDesktop-0.2.0-windows.zip из релиза desktop-v0.2.0, запустите QuickAnswerDesktop.exe. Проверьте SHA-256.",
+        "de": "QuickAnswer-Extension-1.8.4.zip laden, entpacken und den Ordner edge-quick-answer unter edge://extensions oder chrome://extensions (Entwicklermodus) laden. Programm: QuickAnswerDesktop-0.2.0-windows.zip aus dem Release desktop-v0.2.0, QuickAnswerDesktop.exe starten. SHA-256 prüfen.",
+        "en": "Download QuickAnswer-Extension-1.8.4.zip, extract it and load the edge-quick-answer folder at edge://extensions or chrome://extensions (Developer mode). Program: QuickAnswerDesktop-0.2.0-windows.zip from release desktop-v0.2.0, run QuickAnswerDesktop.exe. Verify SHA-256."
       },
       "readmes": {
         "en": [
@@ -1215,16 +1215,16 @@
       "feedback_url": "https://github.com/popovantondev/QuickAnswer/issues/new",
       "assets": [
         {
-          "name": "QuickAnswer-Extension-1.8.3.zip",
-          "size": 101151,
-          "sha256": "b719ca9df11411bc1aa466d534901847cdd5653709a1de746b448f2d240cb99d",
-          "url": "https://github.com/popovantondev/QuickAnswer/releases/download/v1.8.3/QuickAnswer-Extension-1.8.3.zip"
+          "name": "QuickAnswer-Extension-1.8.4.zip",
+          "size": 106427,
+          "sha256": "cd78a0719df5b80b3c0e5706035209ea9cf02e91bb40da565a3f9471a554dadb",
+          "url": "https://github.com/popovantondev/QuickAnswer/releases/download/v1.8.4/QuickAnswer-Extension-1.8.4.zip"
         },
         {
           "name": "SHA256SUMS.txt",
           "size": 99,
-          "sha256": "304f634ac0a5942f8f038ca6b88844fece446721c05558a0a86b26b84e7bd718",
-          "url": "https://github.com/popovantondev/QuickAnswer/releases/download/v1.8.3/SHA256SUMS.txt"
+          "sha256": "191c9c5b248391942dc52b61b040260fce319bf3b38d6e84445c769545dc41cb",
+          "url": "https://github.com/popovantondev/QuickAnswer/releases/download/v1.8.4/SHA256SUMS.txt"
         }
       ],
       "downloads": [],
@@ -1237,13 +1237,29 @@
           "pattern": "\"version\"\\s*:\\s*\"([^\"]+)\""
         }
       ],
-      "edgeVersion": "1.8.3",
-      "desktopVersion": "0.1",
-      "desktopStatus": "untested-source-preview",
-      "compiledExecutable": false,
+      "edgeVersion": "1.8.4",
+      "desktopVersion": "0.2.0",
+      "desktopStatus": "compiled-exe-unsigned",
+      "compiledExecutable": true,
       "license": "not-selected",
       "source_preview_tag": "v1.7.8-desktop-0.1-preview",
-      "source_preview_url": "https://github.com/popovantondev/QuickAnswer/releases/tag/v1.7.8-desktop-0.1-preview"
+      "source_preview_url": "https://github.com/popovantondev/QuickAnswer/releases/tag/v1.7.8-desktop-0.1-preview",
+      "desktop_tag": "desktop-v0.2.0",
+      "desktop_release_url": "https://github.com/popovantondev/QuickAnswer/releases/tag/desktop-v0.2.0",
+      "desktop_assets": [
+        {
+          "name": "QuickAnswerDesktop-0.2.0-windows.zip",
+          "size": 78166,
+          "sha256": "c2f2637eae33fb5f2f7602c74bf331a7e56215efb67830296dfaee6deda75b55",
+          "url": "https://github.com/popovantondev/QuickAnswer/releases/download/desktop-v0.2.0/QuickAnswerDesktop-0.2.0-windows.zip"
+        },
+        {
+          "name": "QuickAnswerDesktop-SHA256SUMS.txt",
+          "size": 211,
+          "sha256": "cbc2e4ab79324045ac5e89e1599a61b35b9e5fdd8f458aaff7b5b2fafe275015",
+          "url": "https://github.com/popovantondev/QuickAnswer/releases/download/desktop-v0.2.0/QuickAnswerDesktop-SHA256SUMS.txt"
+        }
+      ]
     },
     {
       "schema_version": 1,
@@ -1711,7 +1727,7 @@
     "GitHubSync": "C# · WPF",
     "VirtualPianoArranger": "Python · PySide6",
     "SoundLeaf": "C# · PowerShell",
-    "QuickAnswer": "JavaScript",
+    "QuickAnswer": "C# · JavaScript",
     "YouTubeDownloader": "C# · JavaScript",
     "PeakMP3": "C# · .NET",
     "Kartoteka": "Rust · egui · SQLite",
