@@ -1216,14 +1216,14 @@
       "assets": [
         {
           "name": "QuickAnswer-Extension-1.8.4.zip",
-          "size": 106427,
-          "sha256": "cd78a0719df5b80b3c0e5706035209ea9cf02e91bb40da565a3f9471a554dadb",
+          "size": 105838,
+          "sha256": "e48074584f3c6ae9ec4b36317330fdaa3a5fcfcef9d7f0003115b333a21d7019",
           "url": "https://github.com/popovantondev/QuickAnswer/releases/download/v1.8.4/QuickAnswer-Extension-1.8.4.zip"
         },
         {
           "name": "SHA256SUMS.txt",
           "size": 99,
-          "sha256": "191c9c5b248391942dc52b61b040260fce319bf3b38d6e84445c769545dc41cb",
+          "sha256": "90e379ccfbcceeff975760112aecbb7f8a3d138b7bb391aa57859cb3a6278b1b",
           "url": "https://github.com/popovantondev/QuickAnswer/releases/download/v1.8.4/SHA256SUMS.txt"
         }
       ],
