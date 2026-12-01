@@ -1174,26 +1174,26 @@
       "schema_version": 1,
       "name": "Quick Answer",
       "repo": "QuickAnswer",
-      "version": "1.7.8",
-      "platform": "Microsoft Edge · Windows",
-      "status": "source",
-      "tag": null,
+      "version": "1.8.3",
+      "platform": "Edge · Chrome · Windows",
+      "status": "release",
+      "tag": "v1.8.3",
       "source_url": "https://github.com/popovantondev/QuickAnswer",
-      "release_url": null,
+      "release_url": "https://github.com/popovantondev/QuickAnswer/releases/tag/v1.8.3",
       "description": {
-        "ru": "Расширение Edge 1.7.8 и экспериментальные исходники Desktop 0.1 для Windows. Desktop не испытан; EXE нет.",
-        "de": "Edge-Erweiterung 1.7.8 und experimenteller Desktop-Quellcode 0.1 für Windows. Desktop ungetestet; keine EXE.",
-        "en": "Edge extension 1.7.8 and experimental Windows Desktop 0.1 source. Desktop is untested; no EXE."
+        "ru": "Расширение 1.8.3 для Edge и Chrome: Groq, Gemini, а также ChatGPT и Claude Haiku через локальный мост по подписке. Desktop 0.1 — неиспытанные исходники, EXE нет.",
+        "de": "Erweiterung 1.8.3 für Edge und Chrome: Groq, Gemini sowie ChatGPT und Claude Haiku über eine lokale Bridge per Abo. Desktop 0.1 ist ungetesteter Quellcode, keine EXE.",
+        "en": "Extension 1.8.3 for Edge and Chrome: Groq, Gemini, plus ChatGPT and Claude Haiku through a local bridge on your subscription. Desktop 0.1 is untested source; no EXE."
       },
       "requirements": {
-        "ru": "Edge: загрузка распакованного расширения и собственные ключи Groq/Gemini. Desktop: Windows 10/11, PowerShell 5.1, WinForms и .NET Framework; запуск не проверен, локализация частичная, вложенный Bridge несовместим. Вопросы и снимки отправляются провайдеру.",
-        "de": "Edge: entpackte Erweiterung und eigene Groq/Gemini-Schlüssel. Desktop: Windows 10/11, PowerShell 5.1, WinForms und .NET Framework; Start ungeprüft, teilweise lokalisiert, enthaltene Bridge inkompatibel. Fragen und Bilder gehen an den Anbieter.",
-        "en": "Edge: load the unpacked extension and provide your own Groq/Gemini keys. Desktop: Windows 10/11, PowerShell 5.1, WinForms and .NET Framework; launch untested, localization partial, bundled Bridge incompatible. Questions and images go to the provider."
+        "ru": "Microsoft Edge или Google Chrome, распакованное расширение и собственные ключи Groq/Gemini. Для ChatGPT и Claude Haiku — Node.js, Codex CLI или Claude Code с входом по подписке и локальный мост. Desktop: Windows 10/11, PowerShell 5.1; запуск не проверен. Вопросы и снимки отправляются провайдеру.",
+        "de": "Microsoft Edge oder Google Chrome, entpackte Erweiterung und eigene Groq/Gemini-Schlüssel. Für ChatGPT und Claude Haiku: Node.js, Codex CLI bzw. Claude Code mit Abo-Anmeldung und die lokale Bridge. Desktop: Windows 10/11, PowerShell 5.1; Start ungeprüft. Fragen und Bilder gehen an den Anbieter.",
+        "en": "Microsoft Edge or Google Chrome, the unpacked extension and your own Groq/Gemini keys. For ChatGPT and Claude Haiku: Node.js, Codex CLI or Claude Code signed in with your subscription, and the local bridge. Desktop: Windows 10/11, PowerShell 5.1; launch untested. Questions and images go to the provider."
       },
       "start": {
-        "ru": "Откройте руководство: архивы Edge и Desktop Source Preview доступны отдельно. Edge: загрузите edge-quick-answer через edge://extensions; Desktop: desktop/START_QuickAnswer.cmd только для оценки исходников. Проверьте SHA-256.",
-        "de": "Anleitung öffnen: Edge- und Desktop-Source-Preview-Archive sind getrennt verfügbar. Edge: edge-quick-answer unter edge://extensions laden; Desktop: desktop/START_QuickAnswer.cmd nur zur Quellcode-Evaluierung. SHA-256 prüfen.",
-        "en": "Open the guide for separate Edge and Desktop Source Preview archives. Edge: load edge-quick-answer at edge://extensions; Desktop: desktop/START_QuickAnswer.cmd for source evaluation only. Verify SHA-256."
+        "ru": "Скачайте QuickAnswer-Extension-1.8.3.zip, распакуйте и загрузите папку edge-quick-answer через edge://extensions или chrome://extensions (режим разработчика). Проверьте SHA-256.",
+        "de": "QuickAnswer-Extension-1.8.3.zip laden, entpacken und den Ordner edge-quick-answer unter edge://extensions oder chrome://extensions (Entwicklermodus) laden. SHA-256 prüfen.",
+        "en": "Download QuickAnswer-Extension-1.8.3.zip, extract it and load the edge-quick-answer folder at edge://extensions or chrome://extensions (Developer mode). Verify SHA-256."
       },
       "readmes": {
         "en": [
@@ -1215,28 +1215,16 @@
       "feedback_url": "https://github.com/popovantondev/QuickAnswer/issues/new",
       "assets": [
         {
-          "name": "QuickAnswer-1.7.8-Desktop-0.1-PublicSource.zip",
-          "size": 6512417,
-          "sha256": "0c3530ada6638b12931eec80cf4da308a8302972570055af8ddb03988613460e",
-          "url": "https://github.com/popovantondev/QuickAnswer/releases/download/v1.7.8-desktop-0.1-preview/QuickAnswer-1.7.8-Desktop-0.1-PublicSource.zip"
-        },
-        {
-          "name": "QuickAnswer-Desktop-0.1-SourcePreview.zip",
-          "size": 11315,
-          "sha256": "1fce5a49556d9213e0a49a9000fc3cd51d5293d8d538f034aff28db15b59c075",
-          "url": "https://github.com/popovantondev/QuickAnswer/releases/download/v1.7.8-desktop-0.1-preview/QuickAnswer-Desktop-0.1-SourcePreview.zip"
-        },
-        {
-          "name": "QuickAnswer-Edge-1.7.8.zip",
-          "size": 89632,
-          "sha256": "57fc7cf194fde200fd1265e0fcef656587d8304bb5d98bc0825306c10b3b0917",
-          "url": "https://github.com/popovantondev/QuickAnswer/releases/download/v1.7.8-desktop-0.1-preview/QuickAnswer-Edge-1.7.8.zip"
+          "name": "QuickAnswer-Extension-1.8.3.zip",
+          "size": 101151,
+          "sha256": "b719ca9df11411bc1aa466d534901847cdd5653709a1de746b448f2d240cb99d",
+          "url": "https://github.com/popovantondev/QuickAnswer/releases/download/v1.8.3/QuickAnswer-Extension-1.8.3.zip"
         },
         {
           "name": "SHA256SUMS.txt",
-          "size": 314,
-          "sha256": "9dfe4243467b405f1cbdbd59279d56e6aedc94617cb467106f30c9ad956f6d62",
-          "url": "https://github.com/popovantondev/QuickAnswer/releases/download/v1.7.8-desktop-0.1-preview/SHA256SUMS.txt"
+          "size": 99,
+          "sha256": "304f634ac0a5942f8f038ca6b88844fece446721c05558a0a86b26b84e7bd718",
+          "url": "https://github.com/popovantondev/QuickAnswer/releases/download/v1.8.3/SHA256SUMS.txt"
         }
       ],
       "downloads": [],
@@ -1249,7 +1237,7 @@
           "pattern": "\"version\"\\s*:\\s*\"([^\"]+)\""
         }
       ],
-      "edgeVersion": "1.7.8",
+      "edgeVersion": "1.8.3",
       "desktopVersion": "0.1",
       "desktopStatus": "untested-source-preview",
       "compiledExecutable": false,
