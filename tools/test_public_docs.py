@@ -74,6 +74,8 @@ class ProfileReadmeTests(unittest.TestCase):
             self.assertIsNotNone(row,l)
             cells=row.group(1).split('\n')
             self.assertEqual(len(cells),2,l)
+            for g in self.data.get('catalog_games',[]):                         # browser games: a text link right under the two demos
+                self.assertIn('**▶ ['+g['name']+' — ',text);self.assertLess(text.index('demo-piano-'),text.index(g['play_url']))
             self.assertIn('/PeakMP3/',cells[0]);self.assertTrue(cells[0].startswith('<a href="https://popovantondev.github.io/PeakMP3/'))
             self.assertIn('demo-peakmp3-'+l+'-light.',cells[0])
             self.assertTrue(cells[1].startswith('<a href="https://popovantondev.github.io/VirtualPianoArranger/play-'+l+'.html"'))
@@ -85,7 +87,7 @@ class ProfileReadmeTests(unittest.TestCase):
         for l in docs.LANGS:
             text=docs.profile_readme(self.data,l)
             pictures=re.findall(r'<picture>.*?</picture>',text)
-            self.assertEqual(len(pictures),1+2+len(self.data['projects']),l)      # banner, two demos, one card per program
+            self.assertEqual(len(pictures),1+2+len(self.data['projects'])+len(self.data.get('catalog_games',[])),l)      # banner, two demos, one card per program and per browser game
             for picture in pictures:
                 self.assertRegex(picture,r'<source media="\(prefers-color-scheme: dark\)" srcset="https://raw\.githubusercontent\.com/popovantondev/popovantondev/main/docs/readme/[^"]+-'+l+r'-dark\.[0-9a-f]{8}\.webp">')
                 self.assertRegex(picture,r'<img src="[^"]+-'+l+r'-light\.[0-9a-f]{8}\.webp" width="\d+" alt="[^"]{8,}">')
@@ -104,7 +106,7 @@ class ProfileReadmeTests(unittest.TestCase):
         import copy
         fewer=copy.deepcopy(self.data);fewer['projects']=fewer['projects'][:-1]
         errors=docs.validate(fewer,docs.generated(fewer))
-        self.assertTrue(any('the banner shows 20 programs but the catalog has 19' in e for e in errors),errors)
+        self.assertTrue(any('the banner shows 21 programs but the catalog has 20' in e for e in errors),errors)
     def test_profile_readmes_are_valid_and_current(self):
         files=docs.generated(self.data)
         self.assertEqual(docs.validate(self.data,files),[])

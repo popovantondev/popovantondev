@@ -9,7 +9,7 @@ controls.hidden=false;
 function update(){
  const tokens=norm(input.value.trim()).split(/\s+/).filter(Boolean);let shown=0;
  for(const card of cards){
-  const match=(category==='all'||card.dataset.category===category)&&(platform==='all'||card.dataset.platform===platform)&&tokens.every(t=>hay.get(card).includes(t));
+  const match=(category==='all'||card.dataset.category===category)&&(platform==='all'||card.dataset.platform.split(' ').includes(platform))&&tokens.every(t=>hay.get(card).includes(t));
   card.hidden=!match;if(match)shown++;
  }
  count.textContent=shown+' / '+cards.length;empty.hidden=shown!==0;

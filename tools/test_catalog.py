@@ -67,8 +67,8 @@ class CatalogTests(unittest.TestCase):
     def test_tabs_start_on_all_and_cover_the_four_categories(self):
         for name in ('index.html', 'index-en.html', 'index-ru.html'):
             tabs = [a for t, a in tags(self.files[name]) if t == 'button' and a.get('role') == 'tab']
-            self.assertEqual([a['data-category'] for a in tabs], ['all', 'lernen', 'medien', 'werkzeuge', 'daten'], name)
-            self.assertEqual([a['aria-selected'] for a in tabs], ['true', 'false', 'false', 'false', 'false'], name)
+            self.assertEqual([a['data-category'] for a in tabs], ['all', 'lernen', 'medien', 'werkzeuge', 'daten', 'spiele'], name)
+            self.assertEqual([a['aria-selected'] for a in tabs], ['true', 'false', 'false', 'false', 'false', 'false'], name)
         self.assertIn('>Daten &amp; Backup<', self.files['index.html'])
 
     def test_catalog_footer_has_impressum_and_datenschutz(self):
@@ -85,24 +85,26 @@ class CatalogTests(unittest.TestCase):
         # The long table became a grid of card pictures, one per program, under its category heading.
         import sys
         sys.path.insert(0, str(ROOT / 'tools'))
-        from kit_programs import CATEGORIES
+        from catalog_page import CATS as CATEGORIES
+        games = self.data.get('catalog_games', [])
+        order = ('lernen', 'medien', 'werkzeuge', 'daten') + (('spiele',) if games else ())
         for name, lang in (('README.md', 'de'), ('README.en.md', 'en'), ('README.ru.md', 'ru')):
             text = self.files[name]
             body = text.split('\n## ', 3)[2]                  # the section "All applications"
             sections = re.split(r'\n### ', body)[1:]
             self.assertEqual([s.splitlines()[0] for s in sections],
-                             [CATEGORIES[c][lang] for c in ('lernen', 'medien', 'werkzeuge', 'daten')], name)
+                             [CATEGORIES[c][lang] for c in order], name)
             seen = []
             for section in sections:
                 category = next(c for c in CATEGORIES if CATEGORIES[c][lang] == section.splitlines()[0])
                 cards = re.findall(r'<a href="([^"]+)"><picture>.*?alt="([^"]+)"></picture></a>', section)
-                expected = [p for p in self.data['projects'] if self.data['catalog_categories'][p['repo']] == category]
+                expected = [p for p in self.data['projects'] + games if self.data['catalog_categories'][p['repo']] == category]
                 self.assertEqual([c[0] for c in cards], [self.data['catalog_websites'][p['repo']][lang] for p in expected], name)
                 for (href, alt), p in zip(cards, expected):
                     self.assertTrue(alt.startswith(p['name'].replace('&', '&amp;') + ' — ') or lang == 'ru', (name, alt))
                 seen += [p['repo'] for p in expected]
-            self.assertEqual(sorted(seen), sorted(p['repo'] for p in self.data['projects']), name)
-            self.assertEqual(len(seen), 20, name)
+            self.assertEqual(sorted(seen), sorted(p['repo'] for p in self.data['projects'] + games), name)
+            self.assertEqual(len(seen), 20 + len(games), name)
 
     def test_program_count_comes_from_the_catalog_not_from_the_text(self):
         import copy
@@ -111,6 +113,7 @@ class CatalogTests(unittest.TestCase):
         from catalog_page import marquee_sub, apps_count
         fewer = copy.deepcopy(self.data)
         fewer['projects'] = fewer['projects'][:-1]
+        fewer['catalog_games'] = []                       # count only the applications here; games add to the hero number
         gone = self.data['projects'][-1]['repo']
         for lang, word in (('de', 'Anwendungen'), ('en', 'applications'), ('ru', 'приложений')):
             self.assertIn('20 ' + word, marquee_sub(lang, 20))
@@ -207,18 +210,21 @@ class CatalogTests(unittest.TestCase):
             html = self.files[name]
             row = html.split('class="demo-feature-row"', 1)[1].split('id="marquee"', 1)[0]
             links = [a for t, a in tags(row) if t == 'a' and 'peak-demo-feature' in a.get('class', '').split()]
-            self.assertEqual(len(links), 2, name)
-            peak, piano = links
+            games = self.data.get('catalog_games', [])
+            self.assertEqual(len(links), 2 + len(games), name)  # browser games: one wide card under the two
+            peak, piano = links[:2]
+            self.assertEqual([a['href'] for a in links[2:]], [g['play_url'] for g in games], name)
             self.assertIn('/PeakMP3/', peak['href'], name)
             self.assertEqual(piano['href'], 'https://popovantondev.github.io/VirtualPianoArranger/play-%s.html' % lang, name)
             imgs = [a for t, a in tags(row) if t == 'img' and a.get('class') != 'demo-m-art']
             arts = [a['src'] for t, a in tags(row) if t == 'img' and a.get('class') == 'demo-m-art']
-            self.assertEqual(arts, ['assets/peakmp3-demo-thumb-%s.webp' % lang, 'assets/piano-demo-keys.svg'], name)  # phone card pictures
-            self.assertEqual(row.count('class="demo-m"'), 2, name)  # phone cards: real text instead of the 7 px SVG text
+            self.assertEqual(arts, ['assets/peakmp3-demo-thumb-%s.webp' % lang, 'assets/piano-demo-keys.svg'] + [self.data['catalog_icons'][g['repo']] for g in games], name)  # phone card pictures
+            self.assertEqual(row.count('class="demo-m"'), 2 + len(games), name)  # phone cards: real text instead of the 7 px SVG text
             for art in arts:
                 self.assertTrue((ROOT / art).is_file(), art)
-            self.assertEqual([a['src'] for a in imgs], ['assets/peakmp3-demo-%s.svg' % lang, 'assets/piano-demo-%s.svg' % lang], name)
-            self.assertEqual({(a['width'], a['height']) for a in imgs}, {('1400', '520')}, name)
+            self.assertEqual([a['src'] for a in imgs], ['assets/peakmp3-demo-%s.svg' % lang, 'assets/piano-demo-%s.svg' % lang] + ['assets/%s-demo-%s.svg' % (g['repo'], lang) for g in games], name)
+            self.assertEqual({(a['width'], a['height']) for a in imgs[:2]}, {('1400', '520')}, name)
+            self.assertEqual({(a['width'], a['height']) for a in imgs[2:]}, {('2800', '520')} if games else set(), name)  # full row, same type size
             self.assertTrue((ROOT / 'assets' / ('piano-demo-%s.svg' % lang)).is_file())
         css = (ROOT / 'assets' / 'catalog.css').read_text(encoding='utf-8')
         self.assertRegex(css, r'\.demo-feature-row\{display:grid;grid-template-columns:repeat\(2')
