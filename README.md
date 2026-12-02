@@ -14,7 +14,7 @@ Ich entwickle Desktop-Anwendungen fürs Lernen, für Medien und für alltäglich
 </p>
 
 <p>
-<a href="https://popovantondev.github.io/mission-praktikum/play/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/wide-mission-praktikum-de-dark.8195fb49.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/wide-mission-praktikum-de-light.94b6d05f.webp" width="828" alt="Mission Praktikum im Browser spielen"></picture></a>
+<a href="https://popovantondev.github.io/mission-praktikum/play/index.html"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-mission-praktikum-de-dark.98e9a22f.webp"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-mission-praktikum-de-light.9fc72204.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/wide-mission-praktikum-de-dark.8195fb49.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/wide-mission-praktikum-de-light.94b6d05f.webp" width="828" alt="Mission Praktikum im Browser spielen"></picture></a>
 </p>
 
 ## Alle Anwendungen

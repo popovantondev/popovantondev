@@ -14,7 +14,7 @@ I build desktop tools for studying, working with media and managing everyday tas
 </p>
 
 <p>
-<a href="https://popovantondev.github.io/mission-praktikum/play/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/wide-mission-praktikum-en-dark.6b0a33c4.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/wide-mission-praktikum-en-light.d37aad2b.webp" width="828" alt="Play Mission Praktikum in the browser"></picture></a>
+<a href="https://popovantondev.github.io/mission-praktikum/play/index.html"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-mission-praktikum-en-dark.1e3b20f6.webp"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-mission-praktikum-en-light.f663da60.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/wide-mission-praktikum-en-dark.6b0a33c4.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/wide-mission-praktikum-en-light.d37aad2b.webp" width="828" alt="Play Mission Praktikum in the browser"></picture></a>
 </p>
 
 ## All applications
