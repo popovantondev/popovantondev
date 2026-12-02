@@ -145,9 +145,9 @@ def profile_readme(d,l):
         demo=program_site(next(p for p in d['projects'] if p['repo']=='PeakMP3'),l,websites)+'#demo'
         piano=f'https://popovantondev.github.io/VirtualPianoArranger/play-{l}.html'
         # Two cards side by side: PeakMP3 on the left, the piano on the right (they wrap under each other on a phone).
-        out+=[f'## {copy["try"]}','','<p>',profile_picture(manifest,raw,'demo-peakmp3',l,demo),profile_picture(manifest,raw,'demo-piano',l,piano),'</p>','']
-        # Browser games: one long card as wide as the two demos together, on its own line under them (Anton 02.12).
-        if games(d):out+=['<p>',*[profile_wide_picture(manifest,raw,'wide-'+g['repo'],'demo-'+g['repo'],l,g['play_url']) for g in games(d)],'</p>','']
+        out+=[f'## {copy["try"]}','','<p>',profile_picture(manifest,raw,'demo-peakmp3',l,demo),profile_picture(manifest,raw,'demo-piano',l,piano),
+             # Browser games: a long card as wide as the two demos, in the SAME paragraph so it wraps under them with the same gap as between them (Anton 02.12).
+             *[profile_wide_picture(manifest,raw,'wide-'+g['repo'],'demo-'+g['repo'],l,g['play_url']) for g in games(d)],'</p>','']
     out+=[f'## {copy["all"]}','']
     for category in ('lernen','medien','werkzeuge','daten','spiele'):
         cards=[p for p in d['projects']+games(d) if d['catalog_categories'][p['repo']]==category]

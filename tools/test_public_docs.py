@@ -70,12 +70,12 @@ class ProfileReadmeTests(unittest.TestCase):
         for l in docs.LANGS:
             text=docs.profile_readme(self.data,l)
             # Both demo cards sit in one paragraph (side by side; they wrap under each other on a phone): PeakMP3 first, the piano after it.
-            row=re.search(r'<p>\n(<a href="[^"\n]*PeakMP3[^\n]*\n<a [^\n]*)\n</p>',text)
+            row=re.search(r'<p>\n(<a href="[^"\n]*PeakMP3[^\n]*(?:\n<a [^\n]*)+)\n</p>',text)
             self.assertIsNotNone(row,l)
             cells=row.group(1).split('\n')
-            self.assertEqual(len(cells),2,l)
+            self.assertEqual(len(cells),2+len(self.data.get('catalog_games',[])),l)   # long game cards wrap under the two demos in the same paragraph
             for g in self.data.get('catalog_games',[]):                         # browser games: a long card (width of both demos) under them
-                wide=re.search(r'<p>\n(<a href="'+re.escape(g['play_url'])+r'"><picture>[^\n]*)\n</p>',text)
+                wide=re.search(r'\n(<a href="'+re.escape(g['play_url'])+r'"><picture>[^\n]*)\n</p>',text)
                 self.assertIsNotNone(wide,l);self.assertIn('wide-'+g['repo']+'-'+l+'-light.',wide.group(1));self.assertIn('width="828"',wide.group(1))
                 self.assertIn('<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-'+g['repo']+'-'+l+'-light.',wide.group(1))   # one ordinary card on a phone
                 self.assertLess(text.index('demo-piano-'),text.index('wide-'+g['repo']))

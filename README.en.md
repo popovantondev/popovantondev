@@ -11,9 +11,6 @@ I build desktop tools for studying, working with media and managing everyday tas
 <p>
 <a href="https://popovantondev.github.io/PeakMP3/index-en.html#demo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-peakmp3-en-dark.7a49c968.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-peakmp3-en-light.25aa4b6b.webp" width="412" alt="Try PeakMP3 in your browser"></picture></a>
 <a href="https://popovantondev.github.io/VirtualPianoArranger/play-en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-piano-en-dark.55b479a1.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-piano-en-light.f8d4aa93.webp" width="412" alt="Virtual Piano Arranger — Play the piano in your browser"></picture></a>
-</p>
-
-<p>
 <a href="https://popovantondev.github.io/mission-praktikum/play/index.html"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-mission-praktikum-en-dark.1e3b20f6.webp"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-mission-praktikum-en-light.f663da60.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/wide-mission-praktikum-en-dark.6b0a33c4.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/wide-mission-praktikum-en-light.d37aad2b.webp" width="828" alt="Play Mission Praktikum in the browser"></picture></a>
 </p>
 
