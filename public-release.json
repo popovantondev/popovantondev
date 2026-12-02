@@ -1687,7 +1687,8 @@
     "YouTubeDownloader": "assets/app-icons/YouTubeDownloader.png",
     "PeakMP3": "assets/app-icons/PeakMP3.svg",
     "Kartoteka": "assets/app-icons/Kartoteka.svg",
-    "LektienPlayer": "assets/icons/lektien-player.png"
+    "LektienPlayer": "assets/icons/lektien-player.png",
+    "mission-praktikum": "assets/app-icons/mission-praktikum.svg"
   },
   "catalog_categories": {
     "SaveLecture": "lernen",
@@ -1709,7 +1710,8 @@
     "YouTubeDownloader": "medien",
     "PeakMP3": "medien",
     "Kartoteka": "daten",
-    "LektienPlayer": "lernen"
+    "LektienPlayer": "lernen",
+    "mission-praktikum": "spiele"
   },
   "catalog_stacks": {
     "SaveLecture": "C# · WPF",
@@ -1731,7 +1733,8 @@
     "YouTubeDownloader": "C# · JavaScript",
     "PeakMP3": "C# · .NET",
     "Kartoteka": "Rust · egui · SQLite",
-    "LektienPlayer": "Swift · SwiftUI"
+    "LektienPlayer": "Swift · SwiftUI",
+    "mission-praktikum": "JavaScript · Babylon.js"
   },
   "catalog_websites": {
     "SaveLecture": {
@@ -1833,6 +1836,31 @@
       "ru": "https://popovantondev.github.io/LektienPlayer/index-ru.html",
       "de": "https://popovantondev.github.io/LektienPlayer/index.html",
       "en": "https://popovantondev.github.io/LektienPlayer/index-en.html"
+    },
+    "mission-praktikum": {
+      "ru": "https://popovantondev.github.io/mission-praktikum/index-ru.html",
+      "de": "https://popovantondev.github.io/mission-praktikum/index.html",
+      "en": "https://popovantondev.github.io/mission-praktikum/index-en.html"
     }
-  }
+  },
+  "catalog_games": [
+    {
+      "name": "Mission Praktikum",
+      "repo": "mission-praktikum",
+      "platform": "Browser · Desktop",
+      "source_url": "https://github.com/popovantondev/mission-praktikum",
+      "play_url": "https://popovantondev.github.io/mission-praktikum/play/index.html",
+      "feedback_url": "https://github.com/popovantondev/mission-praktikum/issues/new/choose",
+      "description": {
+        "ru": "Небольшая 3D-игра в браузере: шар катится по Альпам — прыжки, спринт, поленницы, коровы и овца. Без установки.",
+        "de": "Ein kleines 3D-Spiel im Browser: Eine Kugel rollt durch die Alpen – Sprünge, Sprint, Holzstapel, Kühe und ein Schaf. Ohne Installation.",
+        "en": "A small 3D browser game: a ball rolls through the Alps — jumps, dash, log piles, cows and a sheep. No installation."
+      },
+      "requirements": {
+        "ru": "Свежий браузер на компьютере с WebGL (Chrome, Edge или Safari). Пока только на компьютере; телефоны и планшеты — позже. Тексты в игре — на немецком.",
+        "de": "Aktueller Desktop-Browser mit WebGL (Chrome, Edge oder Safari). Vorerst nur am Computer; Handys und Tablets folgen später. Spieltexte auf Deutsch.",
+        "en": "A current desktop browser with WebGL (Chrome, Edge or Safari). Desktop only for now; phones and tablets will follow later. In-game text is German."
+      }
+    }
+  ]
 }

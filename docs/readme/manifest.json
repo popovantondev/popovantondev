@@ -1,15 +1,15 @@
 {
- "programs": 20,
+ "programs": 21,
  "images": [
   {
    "kind": "banner",
    "lang": "ru",
    "theme": "light",
-   "path": "docs/readme/banner-ru-light.ec8e0ab7.webp",
+   "path": "docs/readme/banner-ru-light.84189951.webp",
    "width": 880,
    "height": 260,
-   "alt": "popovantondev — 20 приложений для macOS и Windows",
-   "bytes": 41740
+   "alt": "popovantondev — 21 приложение для macOS и Windows",
+   "bytes": 35024
   },
   {
    "kind": "demo-peakmp3",
@@ -235,11 +235,11 @@
    "kind": "banner",
    "lang": "de",
    "theme": "light",
-   "path": "docs/readme/banner-de-light.a44fa315.webp",
+   "path": "docs/readme/banner-de-light.3509e362.webp",
    "width": 880,
    "height": 260,
-   "alt": "popovantondev — 20 Anwendungen für macOS und Windows",
-   "bytes": 41902
+   "alt": "popovantondev — 21 Anwendungen für macOS und Windows",
+   "bytes": 35486
   },
   {
    "kind": "demo-peakmp3",
@@ -465,11 +465,11 @@
    "kind": "banner",
    "lang": "en",
    "theme": "light",
-   "path": "docs/readme/banner-en-light.544235e3.webp",
+   "path": "docs/readme/banner-en-light.352d129a.webp",
    "width": 880,
    "height": 260,
-   "alt": "popovantondev — 20 applications for macOS and Windows",
-   "bytes": 41370
+   "alt": "popovantondev — 21 applications for macOS and Windows",
+   "bytes": 37300
   },
   {
    "kind": "demo-peakmp3",
@@ -695,11 +695,11 @@
    "kind": "banner",
    "lang": "ru",
    "theme": "dark",
-   "path": "docs/readme/banner-ru-dark.16e1a8d5.webp",
+   "path": "docs/readme/banner-ru-dark.912566e0.webp",
    "width": 880,
    "height": 260,
-   "alt": "popovantondev — 20 приложений для macOS и Windows",
-   "bytes": 41416
+   "alt": "popovantondev — 21 приложение для macOS и Windows",
+   "bytes": 34614
   },
   {
    "kind": "demo-peakmp3",
@@ -925,11 +925,11 @@
    "kind": "banner",
    "lang": "de",
    "theme": "dark",
-   "path": "docs/readme/banner-de-dark.7985820e.webp",
+   "path": "docs/readme/banner-de-dark.6a6d8db1.webp",
    "width": 880,
    "height": 260,
-   "alt": "popovantondev — 20 Anwendungen für macOS und Windows",
-   "bytes": 41738
+   "alt": "popovantondev — 21 Anwendungen für macOS und Windows",
+   "bytes": 36230
   },
   {
    "kind": "demo-peakmp3",
@@ -1155,11 +1155,11 @@
    "kind": "banner",
    "lang": "en",
    "theme": "dark",
-   "path": "docs/readme/banner-en-dark.b0b9efa0.webp",
+   "path": "docs/readme/banner-en-dark.8b20730b.webp",
    "width": 880,
    "height": 260,
-   "alt": "popovantondev — 20 applications for macOS and Windows",
-   "bytes": 41398
+   "alt": "popovantondev — 21 applications for macOS and Windows",
+   "bytes": 35976
   },
   {
    "kind": "demo-peakmp3",
@@ -1380,6 +1380,66 @@
    "height": 112,
    "alt": "Lektien Player — Lecture player for Mac: recognition, translation, voice-over",
    "bytes": 6880
+  },
+  {
+   "kind": "card-mission-praktikum",
+   "lang": "ru",
+   "theme": "light",
+   "path": "docs/readme/card-mission-praktikum-ru-light.d644085f.webp",
+   "width": 412,
+   "height": 112,
+   "alt": "Mission Praktikum — 3D-игра в браузере",
+   "bytes": 6658
+  },
+  {
+   "kind": "card-mission-praktikum",
+   "lang": "ru",
+   "theme": "dark",
+   "path": "docs/readme/card-mission-praktikum-ru-dark.488d1990.webp",
+   "width": 412,
+   "height": 112,
+   "alt": "Mission Praktikum — 3D-игра в браузере",
+   "bytes": 6554
+  },
+  {
+   "kind": "card-mission-praktikum",
+   "lang": "de",
+   "theme": "light",
+   "path": "docs/readme/card-mission-praktikum-de-light.b0a503f1.webp",
+   "width": 412,
+   "height": 112,
+   "alt": "Mission Praktikum — 3D-Spiel im Browser",
+   "bytes": 6662
+  },
+  {
+   "kind": "card-mission-praktikum",
+   "lang": "de",
+   "theme": "dark",
+   "path": "docs/readme/card-mission-praktikum-de-dark.69c73736.webp",
+   "width": 412,
+   "height": 112,
+   "alt": "Mission Praktikum — 3D-Spiel im Browser",
+   "bytes": 6724
+  },
+  {
+   "kind": "card-mission-praktikum",
+   "lang": "en",
+   "theme": "light",
+   "path": "docs/readme/card-mission-praktikum-en-light.e0673d8c.webp",
+   "width": 412,
+   "height": 112,
+   "alt": "Mission Praktikum — 3D browser game",
+   "bytes": 6766
+  },
+  {
+   "kind": "card-mission-praktikum",
+   "lang": "en",
+   "theme": "dark",
+   "path": "docs/readme/card-mission-praktikum-en-dark.0d68ee64.webp",
+   "width": 412,
+   "height": 112,
+   "alt": "Mission Praktikum — 3D browser game",
+   "bytes": 6700
   }
  ],
  "previews": [

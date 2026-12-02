@@ -1,8 +1,8 @@
 <p align="right"><a href="README.ru.md">Русский</a> · <a href="README.md">Deutsch</a> · <a href="README.en.md">English</a></p>
 
-<a href="https://popovantondev.github.io/popovantondev/index-en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-en-dark.b0b9efa0.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-en-light.544235e3.webp" width="880" alt="popovantondev — 20 applications for macOS and Windows"></picture></a>
+<a href="https://popovantondev.github.io/popovantondev/index-en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-en-dark.8b20730b.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-en-light.352d129a.webp" width="880" alt="popovantondev — 21 applications for macOS and Windows"></picture></a>
 
-I build desktop tools for studying, working with media and managing everyday tasks on macOS and Windows. The catalog currently lists 20 applications.
+I build desktop tools for studying, working with media and managing everyday tasks on macOS and Windows. The catalog currently lists 21 applications.
 
 **[→ Browse applications & guides](https://popovantondev.github.io/popovantondev/index-en.html)**
 
@@ -12,6 +12,8 @@ I build desktop tools for studying, working with media and managing everyday tas
 <a href="https://popovantondev.github.io/PeakMP3/index-en.html#demo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-peakmp3-en-dark.7a49c968.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-peakmp3-en-light.25aa4b6b.webp" width="412" alt="Try PeakMP3 in your browser"></picture></a>
 <a href="https://popovantondev.github.io/VirtualPianoArranger/play-en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-piano-en-dark.55b479a1.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-piano-en-light.f8d4aa93.webp" width="412" alt="Virtual Piano Arranger — Play the piano in your browser"></picture></a>
 </p>
+
+**▶ [Mission Praktikum — play it now in your browser](https://popovantondev.github.io/mission-praktikum/play/index.html)**
 
 ## All applications
 
@@ -55,6 +57,12 @@ I build desktop tools for studying, working with media and managing everyday tas
 <a href="https://popovantondev.github.io/Kartoteka/index-en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/card-Kartoteka-en-dark.49a10c3e.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/card-Kartoteka-en-light.b790b7b7.webp" width="412" alt="Kartoteka — Contacts, collections and lists on your own computer"></picture></a>
 </p>
 
+### Games
+
+<p>
+<a href="https://popovantondev.github.io/mission-praktikum/index-en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/card-mission-praktikum-en-dark.0d68ee64.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/card-mission-praktikum-en-light.e0673d8c.webp" width="412" alt="Mission Praktikum — 3D browser game"></picture></a>
+</p>
+
 <details>
 <summary>Links to downloads, guides and bug reports</summary>
 
@@ -80,6 +88,7 @@ I build desktop tools for studying, working with media and managing everyday tas
 | [PeakMP3](https://popovantondev.github.io/PeakMP3/index-en.html) | Windows 7 SP1 / 10 / 11 · x86 / x64<br>Preview 0.16.0 | [Download](https://github.com/popovantondev/YouTubeDownloader/releases/tag/v2.6.0) · [Source](https://github.com/popovantondev/PeakMP3) · [User guide](https://popovantondev.github.io/PeakMP3/Guide-en.html) · [Try in browser](https://popovantondev.github.io/PeakMP3/index-en.html#demo) · [Report a problem](https://github.com/popovantondev/PeakMP3/issues/new) |
 | [Kartoteka](https://popovantondev.github.io/Kartoteka/index-en.html) | Windows 11 · x64<br>Release 0.5.0 | [Download](https://github.com/popovantondev/Kartoteka/releases/tag/v0.5.0) · [Source](https://github.com/popovantondev/Kartoteka) · [User guide](https://popovantondev.github.io/Kartoteka/Guide-en.html) · [Report a problem](https://github.com/popovantondev/Kartoteka/issues/new) |
 | [Lektien Player](https://popovantondev.github.io/LektienPlayer/index-en.html) | macOS 15+ · Apple Silicon<br>Source only | [Source](https://github.com/popovantondev/LektienPlayer) · [User guide](https://popovantondev.github.io/LektienPlayer/Guide-en.html) · [Report a problem](https://github.com/popovantondev/LektienPlayer/issues/new) |
+| [Mission Praktikum](https://popovantondev.github.io/mission-praktikum/index-en.html) | Browser · Desktop<br>Browser game | [Play now](https://popovantondev.github.io/mission-praktikum/play/index.html) · [Source](https://github.com/popovantondev/mission-praktikum) · [Report a problem](https://github.com/popovantondev/mission-praktikum/issues/new/choose) |
 
 *PeakMP3 ships inside the YouTube Downloader installer, so the download link of PeakMP3 opens the YouTube Downloader release.*
 
@@ -97,6 +106,6 @@ For help or a bug report, use “Report a problem” in the application row. Inc
 
 ### Built with
 
-C# · Python · Swift · WPF · PySide6 · .NET · [JavaScript — Quick Answer](https://popovantondev.github.io/QuickAnswer/index-en.html) · SwiftUI · Ruby · AppKit · PowerShell · Rust · egui · SQLite
+C# · Python · Swift · WPF · PySide6 · [JavaScript — Quick Answer](https://popovantondev.github.io/QuickAnswer/index-en.html) · .NET · SwiftUI · Ruby · AppKit · PowerShell · Rust · egui · SQLite · Babylon.js
 
 Read the guide and release notes before use.

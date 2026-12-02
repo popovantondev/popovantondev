@@ -119,9 +119,9 @@ def profile_picture(manifest,raw,kind,l,href):
     return f'<a href="{escape(href)}"><picture><source media="(prefers-color-scheme: dark)" srcset="{raw+dark["path"]}"><img src="{raw+light["path"]}" width="{light["width"]}" alt="{escape(light["alt"])}"></picture></a>'
 def profile_readme(d,l):
     sys.path.insert(0,str(ROOT/'tools'))
-    from catalog_page import apps_count,marquee_sub
+    from catalog_page import apps_count,marquee_sub,CATS,GAME,DEMO,games,total
     from kit_programs import CATEGORIES
-    t=LABELS[l];e=escape;websites=d.get('catalog_websites');n=len(d['projects'])
+    t=LABELS[l];e=escape;websites=d.get('catalog_websites');n=total(d)
     manifest=profile_manifest();raw='https://raw.githubusercontent.com/popovantondev/'+d['repo']+'/main/'
     copy={
         'en':{'intro':'I build desktop tools for studying, working with media and managing everyday tasks on macOS and Windows.','count':'The catalog currently lists {apps}.','catalog':'Browse applications & guides','try':'Try it now','all':'All applications','table':'Links to downloads, guides and bug reports','screens':'Interface previews','help':'Downloads & support','help_text':'Open a program’s guide for requirements and first steps. Download the application from Releases, not the source-code ZIP. Preview releases are still being developed; source-only projects have no ready-to-install package.','support':'For help or a bug report, use “Report a problem” in the application row. Include the application version, operating system and steps to reproduce the problem.','tech':'Built with'},
@@ -138,15 +138,19 @@ def profile_readme(d,l):
         piano=f'https://popovantondev.github.io/VirtualPianoArranger/play-{l}.html'
         # Two cards side by side: PeakMP3 on the left, the piano on the right (they wrap under each other on a phone).
         out+=[f'## {copy["try"]}','','<p>',profile_picture(manifest,raw,'demo-peakmp3',l,demo),profile_picture(manifest,raw,'demo-piano',l,piano),'</p>','']
+        # Browser games: a bold text link (the README picture budget of 200 KB has no room for a third demo picture).
+        out+=[f'**▶ [{g["name"]} — {DEMO["game"]["title"][l][1]}]({g["play_url"]})**' for g in games(d)]+([''] if games(d) else [])
     out+=[f'## {copy["all"]}','']
-    for category in ('lernen','medien','werkzeuge','daten'):
-        cards=[p for p in d['projects'] if d['catalog_categories'][p['repo']]==category]
+    for category in ('lernen','medien','werkzeuge','daten','spiele'):
+        cards=[p for p in d['projects']+games(d) if d['catalog_categories'][p['repo']]==category]
         if not cards:continue
-        out+=[f'### {CATEGORIES[category][l]}','','<p>',*[profile_picture(manifest,raw,'card-'+p['repo'],l,program_site(p,l,websites)) for p in cards],'</p>','']
+        out+=[f'### {CATS[category][l]}','','<p>',*[profile_picture(manifest,raw,'card-'+p['repo'],l,program_site(p,l,websites)) for p in cards],'</p>','']
     # The long table stays as text for readers, search and assistive tech; the cards above are its picture.
     out+=['<details>',f'<summary>{copy["table"]}</summary>','',f'| {t["catalog"]} | {t["os"]} / {t["status"]} | {t["links"]} |','|---|---|---|']
     for p in d['projects']:
         out.append(f'| [{p["name"]}]({program_site(p,l,websites)}) | {p["platform"]}<br>{status(p,l)} | {links(p)} |')
+    for g in games(d):
+        x=GAME[l];out.append(f'| [{g["name"]}]({websites[g["repo"]][l]}) | {g["platform"]}<br>{x["status"]} | [{x["play"]}]({g["play_url"]}) · [{t["source"]}]({g["source_url"]}) · [{t["bug"]}]({g["feedback_url"]}) |')
     out+=['',*[f'*{note}*' for note in shared_note(d,l)],'','</details>','']
     # Preview pictures of the programs are linked, not embedded: the profile keeps its picture weight small.
     names={p['repo']:p['name'] for p in d['projects']}
@@ -242,7 +246,8 @@ def validate(d,files,online=False,published=False):
         try:manifest=profile_manifest()
         except ValueError as exc:errors.append(str(exc))
         else:
-            if manifest.get('programs')!=len(projects):errors.append(f'{PROFILE_MANIFEST}: the banner shows {manifest.get("programs")} programs but the catalog has {len(projects)}: rebuild the profile pictures')
+            listed=len(projects)+len(d.get('catalog_games',[]))
+            if manifest.get('programs')!=listed:errors.append(f'{PROFILE_MANIFEST}: the banner shows {manifest.get("programs")} programs but the catalog has {listed}: rebuild the profile pictures')
     for name,expected in files.items():
         text=(ROOT/name).read_text(encoding='utf-8')
         if text!=expected:errors.append(name+': regenerate release summary')

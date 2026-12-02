@@ -1,8 +1,8 @@
 <p align="right"><a href="README.ru.md">Русский</a> · <a href="README.md">Deutsch</a> · <a href="README.en.md">English</a></p>
 
-<a href="https://popovantondev.github.io/popovantondev/index-ru.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-ru-dark.16e1a8d5.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-ru-light.ec8e0ab7.webp" width="880" alt="popovantondev — 20 приложений для macOS и Windows"></picture></a>
+<a href="https://popovantondev.github.io/popovantondev/index-ru.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-ru-dark.912566e0.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-ru-light.84189951.webp" width="880" alt="popovantondev — 21 приложение для macOS и Windows"></picture></a>
 
-Разрабатываю приложения для учёбы, работы с медиа и повседневных задач на macOS и Windows. В каталоге сейчас 20 приложений.
+Разрабатываю приложения для учёбы, работы с медиа и повседневных задач на macOS и Windows. В каталоге сейчас 21 приложение.
 
 **[→ Каталог программ и руководств](https://popovantondev.github.io/popovantondev/index-ru.html)**
 
@@ -12,6 +12,8 @@
 <a href="https://popovantondev.github.io/PeakMP3/index-ru.html#demo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-peakmp3-ru-dark.74ccff95.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-peakmp3-ru-light.59323e76.webp" width="412" alt="Попробовать PeakMP3 в браузере"></picture></a>
 <a href="https://popovantondev.github.io/VirtualPianoArranger/play-ru.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-piano-ru-dark.836d135b.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-piano-ru-light.b97a4184.webp" width="412" alt="Virtual Piano Arranger — Играть на пианино в браузере"></picture></a>
 </p>
+
+**▶ [Mission Praktikum — играть прямо сейчас](https://popovantondev.github.io/mission-praktikum/play/index.html)**
 
 ## Все программы
 
@@ -55,6 +57,12 @@
 <a href="https://popovantondev.github.io/Kartoteka/index-ru.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/card-Kartoteka-ru-dark.f430890b.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/card-Kartoteka-ru-light.4b048613.webp" width="412" alt="Картотека — Карточки, таблицы и списки на вашем компьютере"></picture></a>
 </p>
 
+### Игры
+
+<p>
+<a href="https://popovantondev.github.io/mission-praktikum/index-ru.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/card-mission-praktikum-ru-dark.488d1990.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/card-mission-praktikum-ru-light.d644085f.webp" width="412" alt="Mission Praktikum — 3D-игра в браузере"></picture></a>
+</p>
+
 <details>
 <summary>Ссылки на загрузку, инструкции и сообщения об ошибках</summary>
 
@@ -80,6 +88,7 @@
 | [PeakMP3](https://popovantondev.github.io/PeakMP3/index-ru.html) | Windows 7 SP1 / 10 / 11 · x86 / x64<br>Предварительный выпуск 0.16.0 | [Скачать](https://github.com/popovantondev/YouTubeDownloader/releases/tag/v2.6.0) · [Исходники](https://github.com/popovantondev/PeakMP3) · [Инструкция](https://popovantondev.github.io/PeakMP3/Guide-ru.html) · [Попробовать в браузере](https://popovantondev.github.io/PeakMP3/index-ru.html#demo) · [Сообщить об ошибке](https://github.com/popovantondev/PeakMP3/issues/new) |
 | [Kartoteka](https://popovantondev.github.io/Kartoteka/index-ru.html) | Windows 11 · x64<br>Выпуск 0.5.0 | [Скачать](https://github.com/popovantondev/Kartoteka/releases/tag/v0.5.0) · [Исходники](https://github.com/popovantondev/Kartoteka) · [Инструкция](https://popovantondev.github.io/Kartoteka/Guide-ru.html) · [Сообщить об ошибке](https://github.com/popovantondev/Kartoteka/issues/new) |
 | [Lektien Player](https://popovantondev.github.io/LektienPlayer/index-ru.html) | macOS 15+ · Apple Silicon<br>Только исходники | [Исходники](https://github.com/popovantondev/LektienPlayer) · [Инструкция](https://popovantondev.github.io/LektienPlayer/Guide-ru.html) · [Сообщить об ошибке](https://github.com/popovantondev/LektienPlayer/issues/new) |
+| [Mission Praktikum](https://popovantondev.github.io/mission-praktikum/index-ru.html) | Browser · Desktop<br>Браузерная игра | [Играть сейчас](https://popovantondev.github.io/mission-praktikum/play/index.html) · [Исходники](https://github.com/popovantondev/mission-praktikum) · [Сообщить об ошибке](https://github.com/popovantondev/mission-praktikum/issues/new/choose) |
 
 *PeakMP3 входит в установочный пакет YouTube Downloader, поэтому ссылка «Скачать» у PeakMP3 ведёт на релиз YouTube Downloader.*
 
@@ -97,6 +106,6 @@
 
 ### Технологии
 
-C# · Python · Swift · WPF · PySide6 · .NET · [JavaScript — Quick Answer](https://popovantondev.github.io/QuickAnswer/index-ru.html) · SwiftUI · Ruby · AppKit · PowerShell · Rust · egui · SQLite
+C# · Python · Swift · WPF · PySide6 · [JavaScript — Quick Answer](https://popovantondev.github.io/QuickAnswer/index-ru.html) · .NET · SwiftUI · Ruby · AppKit · PowerShell · Rust · egui · SQLite · Babylon.js
 
 Перед использованием прочитайте руководство и примечания к выпуску.

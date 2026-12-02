@@ -6,10 +6,25 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from kit_programs import CATEGORIES
 
+# Browser games (public-release.json catalog_games) are not desktop applications: own category, not in the kit search or the ticker.
+CATS={**CATEGORIES,'spiele':{'de':'Spiele','en':'Games','ru':'Игры'}}
+GAME={'ru':dict(status='Браузерная игра',play='Играть сейчас',site='Сайт игры',requirements='Требования'),
+      'de':dict(status='Browserspiel',play='Jetzt spielen',site='Webseite',requirements='Voraussetzungen'),
+      'en':dict(status='Browser game',play='Play now',site='Website',requirements='Requirements')}
+def games(d):
+ return d.get('catalog_games',[])
+def total(d):
+ """Applications plus browser games: the number in the hero, the result counter and the README text."""
+ return len(d['projects'])+len(games(d))
+def programs_word(n,l,c):
+ if l!='ru':return f"{n} {c['count']}"
+ word='программа' if n%10==1 and n%100!=11 else 'программы' if 2<=n%10<=4 and not 12<=n%100<=14 else 'программ'
+ return f'{n} {word}'
+
 KIT_VERSION=(Path(__file__).resolve().parents[1]/'assets'/'kit'/'KIT_VERSION').read_text(encoding='utf-8').strip()
-CATALOG_REV='r9'  # raise when assets/catalog.css or catalog.js change, so browsers drop the old copies
+CATALOG_REV='r10'  # raise when assets/catalog.css or catalog.js change, so browsers drop the old copies
 GITHUB='https://github.com/popovantondev'
-ORDER=('lernen','medien','werkzeuge','daten')
+ORDER=('lernen','medien','werkzeuge','daten','spiele')
 ALL_LABEL={'ru':'Все','de':'Alle','en':'All'}
 
 COPY={
@@ -74,22 +89,41 @@ DEMO={
   title={'ru':('Играй на пианино','прямо в браузере'),'de':('Klavier spielen','direkt im Browser'),'en':('Play the piano','in your browser')},
   sub={'ru':('Мышь · касание · клавиатура компьютера','Звук Salamander Grand Piano'),'de':('Maus · Touch · Computertastatur','Klang Salamander Grand Piano'),'en':('Mouse · touch · computer keyboard','Salamander Grand Piano sound')},
   button={'ru':'▶ Играть в браузере','de':'▶ Im Browser spielen','en':'▶ Play in the browser'},
-  alt={'ru':'Играть в браузере','de':'Im Browser spielen','en':'Play in the browser'},name='Virtual Piano Arranger')}
+  alt={'ru':'Играть в браузере','de':'Im Browser spielen','en':'Play in the browser'},name='Virtual Piano Arranger'),
+ 'game':dict(
+  eyebrow='MISSION PRAKTIKUM · 3D · BROWSER',
+  title={'ru':('Mission Praktikum','играть прямо сейчас'),'de':('Mission Praktikum','jetzt im Browser spielen'),'en':('Mission Praktikum','play it now in your browser')},
+  sub={'ru':('Шар катится по Альпам · прыжки · спринт · коровы','Пока только на компьютере · JavaScript · Babylon.js'),'de':('Eine Kugel rollt durch die Alpen · Sprünge · Sprint · Kühe','Vorerst nur am Computer · JavaScript · Babylon.js'),'en':('A ball rolls through the Alps · jumps · dash · cows','Desktop only for now · JavaScript · Babylon.js')},
+  button={'ru':'▶ Играть сейчас','de':'▶ Jetzt spielen','en':'▶ Play now'},
+  alt={'ru':'Играть сейчас','de':'Jetzt spielen','en':'Play now'},name='Mission Praktikum')}
 
 def demo_card(kind,l,href,cls):
  """Two pictures of one banner: the wide SVG on desktop and a real HTML card on phones (CSS shows one of them; the SVG text is 7 px on a phone)."""
  d=DEMO[kind]
- art=f'assets/peakmp3-demo-thumb-{l}.webp' if kind=='peak' else 'assets/piano-demo-keys.svg'
- size=('240" height="399' if kind=='peak' else '120" height="150')
- return (f'<a class="{cls}" href="{e(href)}"><img src="assets/{"peakmp3" if kind=="peak" else "piano"}-demo-{l}.svg" width="1400" height="520" alt="{e(d["name"])} — {e(d["alt"][l])}" loading="lazy">'
+ art={'peak':f'assets/peakmp3-demo-thumb-{l}.webp','piano':'assets/piano-demo-keys.svg','game':'assets/app-icons/mission-praktikum.svg'}[kind]
+ size={'peak':'240" height="399','piano':'120" height="150','game':'96" height="96'}[kind]
+ banner={'peak':'peakmp3','piano':'piano','game':'mission-praktikum'}[kind]
+ wide='2800' if kind=='game' else '1400'
+ return (f'<a class="{cls}" href="{e(href)}"><img src="assets/{banner}-demo-{l}.svg" width="{wide}" height="520" alt="{e(d["name"])} — {e(d["alt"][l])}" loading="lazy">'
   f'<span class="demo-m"><span class="demo-m-eyebrow">{e(d["eyebrow"])}</span>'
   f'<span class="demo-m-copy"><strong class="demo-m-title">{e(d["title"][l][0])}<br>{e(d["title"][l][1])}</strong><span class="demo-m-sub">{e(d["sub"][l][0])}</span><span class="demo-m-sub">{e(d["sub"][l][1])}</span></span>'
   f'<img class="demo-m-art" src="{art}" width="{size}" alt="" loading="lazy"><span class="demo-m-btn">{e(d["button"][l])}</span></span></a>')
 
-def demo_row(l):
+def demo_row(l,d=None):
  peak=f'https://popovantondev.github.io/PeakMP3/{"index.html" if l=="de" else "index-"+l+".html"}#demo'
  piano=f'https://popovantondev.github.io/VirtualPianoArranger/play-{l}.html'
- return '<div class="demo-feature-row">'+demo_card('peak',l,peak,'peak-demo-feature demo-peak')+demo_card('piano',l,piano,'peak-demo-feature piano-demo-feature demo-piano')+'</div>'
+ return '<div class="demo-feature-row">'+demo_card('peak',l,peak,'peak-demo-feature demo-peak')+demo_card('piano',l,piano,'peak-demo-feature piano-demo-feature demo-piano')+''.join(demo_card('game',l,g['play_url'],'peak-demo-feature game-demo-feature demo-game') for g in games(d or {}))+'</div>'
+
+def game_card(d,g,l,c):
+ """A browser game in the catalog grid: plays on any desktop, so both platform filters show it."""
+ x=GAME[l];site=d['catalog_websites'][g['repo']][l];stack=d['catalog_stacks'][g['repo']];cat=d['catalog_categories'][g['repo']]
+ buttons=[('ppk-btn ppk-btn-primary',g['play_url'],'▶ '+x['play']),('ppk-btn',site,x['site']),('ppk-btn ppk-btn-gh',g['source_url'],c.get('source_label') or {'ru':'Исходники','de':'Quellcode','en':'Source'}[l]),('ppk-btn support-link',g['feedback_url'],{'ru':'Сообщить об ошибке','de':'Fehler melden','en':'Report a problem'}[l])]
+ return (f'<article class="project" id="{e(g['repo'])}" data-platform="macos windows" data-category="{cat}" data-keywords="{e(CATS[cat][l]+' '+stack)}">\n'
+  f'<div class="project-heading"><span class="project-badge"><img class="project-icon" src="{e(d['catalog_icons'][g['repo']])}" width="64" height="64" alt="" decoding="async" loading="lazy"></span><span class="platform">{e(g['platform'])}</span></div>\n'
+  f'<div class="project-title-row"><h2><a href="{e(site)}">{e(g['name'])}</a></h2><a class="try-demo" href="{e(g['play_url'])}">{e(x['play'])} <span aria-hidden="true">↗</span></a></div><p class="project-meta"><span class="status game">{e(x['status'])}</span><span class="ppk-chip"><i class="ppk-dot"></i>{e(stack)}</span></p>\n'
+  f'<p class="description">{e(g['description'][l])}</p>\n'
+  f'<details class="requirements"><summary>{e(c['requirements'])}</summary><p>{e(g['requirements'][l])}</p></details>\n'
+  '<div class="actions">'+''.join(f'<a class="{cls}" href="{e(url)}">{e(label)}</a>' for cls,url,label in buttons)+'</div></article>')
 
 def head_meta(c,l,labels):
  o=OG[l];url=SITE+('index.html' if l=='de' else f'index-{l}.html');image=f'{SITE}assets/profile-studio-{l}.png'
@@ -111,7 +145,7 @@ def render(d,l,labels,status,actions,notes=()):
   icon=d['catalog_icons'][p['repo']]
   category=d['catalog_categories'][p['repo']]
   stack=d['catalog_stacks'][p['repo']]
-  keywords=' '.join([CATEGORIES[category][l],stack])
+  keywords=' '.join([CATS[category][l],stack])
   notice=f'<p class="collection-notice">{e(PERMISSION_NOTICE[l])}</p>' if p['repo']=='SaveLecture' else ''
   if shared.get(p['repo']):notice+=f'<p class="collection-notice">{e(shared[p["repo"]])}</p>'
   links=actions(p,l)
@@ -130,15 +164,16 @@ def render(d,l,labels,status,actions,notes=()):
 <p class="description">{e(p['description'][l])}</p>{notice}
 <details class="requirements"><summary>{e(c['requirements'])}</summary><p>{e(p['requirements'][l])}</p></details>
 <div class="actions">{''.join(buttons)}</div></article>''')
- n=len(d['projects'])
- tabs=''.join(f'<button type="button" role="tab" id="tab-{key}" aria-selected="{"true" if key=="all" else "false"}" aria-controls="projects" data-category="{key}">{e(label)}</button>' for key,label in [('all',ALL_LABEL[l])]+[(k,CATEGORIES[k][l]) for k in ORDER])
+ for g in games(d):cards.append(game_card(d,g,l,c))
+ n=total(d);n_apps=len(d['projects'])
+ tabs=''.join(f'<button type="button" role="tab" id="tab-{key}" aria-selected="{"true" if key=="all" else "false"}" aria-controls="projects" data-category="{key}">{e(label)}</button>' for key,label in [('all',ALL_LABEL[l])]+[(k,CATS[k][l]) for k in ORDER])
  return f'''<!doctype html>
 <html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{e(c['intro'])}"><meta name="theme-color" content="#f3f6fb" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0c131b" media="(prefers-color-scheme: dark)">{head_meta(c,l,labels)}<title>popovantondev — {e(labels[l]['catalog'])}</title><link rel="icon" href="data:,"><script src="assets/kit/kit-theme.js"></script><link rel="stylesheet" href="assets/kit/kit.css?v={KIT_VERSION}"><link rel="stylesheet" href="assets/catalog.css?v=kit-{KIT_VERSION}-{CATALOG_REV}"><script src="assets/kit/programs.js?v={KIT_VERSION}" defer></script><script src="assets/kit/kit.js?v={KIT_VERSION}" defer></script><script src="assets/catalog.js?v=kit-{KIT_VERSION}-{CATALOG_REV}" defer></script></head>
 <body class="ppk-page"><a class="ppk-skip" href="#catalog">{e(c['skip'])}</a>
 <div class="ppk-nav-wrap" id="ppk-nav-wrap"><nav class="ppk-nav" aria-label="{e(c['nav'])}"><a class="ppk-brand" href="{("index.html" if l=="de" else "index-"+l+".html")}"><span>popovantondev</span></a><span class="ppk-spacer"></span><button class="ppk-search-btn" type="button" data-ppk-open-search aria-label="{e(c['search_label'])}"><span>{e(c['search_text'])}</span><kbd>{e(c['kbd'])}</kbd></button><div class="ppk-langs">{nav}</div><button class="ppk-icon-btn ppk-theme-btn" type="button" data-ppk-theme aria-label="{e(c['theme'])}"></button><a class="ppk-icon-btn ppk-gh-btn" href="{GITHUB}" aria-label="GitHub"></a></nav></div>
-<main class="ppk-shell" id="main"><section class="hero hero-studio"><div class="studio-art" aria-hidden="true"><div class="scene"><img class="photograph" src="assets/studio/studio-desktops.webp" width="2048" height="768" alt="" aria-hidden="true"><div class="desktop mac-desktop" style="transform:matrix3d(0.362478164855,0.00268640514118,0,2.11527963873e-05,-0.00544406398359,0.354618133095,0,-2.39855755711e-05,0,0,1,0,91,127,0,1)" aria-hidden="true"><img class="app translator" src="assets/studio/translate-{l}.webp" width="1160" height="756" alt=""><div class="sender-window"><div class="titlebar"><span class="traffic"><i></i><i></i><i></i></span>Telegram Media Sender</div><img src="assets/studio/sender-{l}.webp" width="1040" height="702" alt=""></div></div><div class="desktop windows-desktop" style="transform:matrix3d(0.307737845066,-0.00272982638239,0,-1.96390387222e-05,-0.0464419135057,0.323316632667,0,-2.52904813132e-05,0,0,1,0,1407,139,0,1)" aria-hidden="true"><img class="app peak" src="assets/studio/peak-{l}.webp" width="700" height="1163" alt=""><img class="app quick" src="assets/studio/quick-{l}.webp" width="420" height="586" alt=""></div></div></div><div class="hero-copy"><p class="eyebrow">{e(c['eyebrow'])}</p><h1>{title}</h1><p class="lead">{e(c['intro'])}</p><div class="hero-actions"><a class="primary" href="#catalog">{e(c['browse'])} <span aria-hidden="true">↘</span></a><a href="{GITHUB}">{e(c['github'])} <span aria-hidden="true">↗</span></a></div><div class="hero-meta"><span>{n} {e(c['count'])}</span><span>macOS / Windows</span><span>RU / DE / EN</span></div></div></section>
-{demo_row(l)}
-<section id="marquee" class="ppk-section marquee-section" aria-labelledby="marquee-title"><h2 id="marquee-title">{e(MARQUEE[l]['title'])}</h2><p class="ppk-sub">{marquee_sub_html(l,n)}</p>{marquee(d,l,actions)}</section>
+<main class="ppk-shell" id="main"><section class="hero hero-studio"><div class="studio-art" aria-hidden="true"><div class="scene"><img class="photograph" src="assets/studio/studio-desktops.webp" width="2048" height="768" alt="" aria-hidden="true"><div class="desktop mac-desktop" style="transform:matrix3d(0.362478164855,0.00268640514118,0,2.11527963873e-05,-0.00544406398359,0.354618133095,0,-2.39855755711e-05,0,0,1,0,91,127,0,1)" aria-hidden="true"><img class="app translator" src="assets/studio/translate-{l}.webp" width="1160" height="756" alt=""><div class="sender-window"><div class="titlebar"><span class="traffic"><i></i><i></i><i></i></span>Telegram Media Sender</div><img src="assets/studio/sender-{l}.webp" width="1040" height="702" alt=""></div></div><div class="desktop windows-desktop" style="transform:matrix3d(0.307737845066,-0.00272982638239,0,-1.96390387222e-05,-0.0464419135057,0.323316632667,0,-2.52904813132e-05,0,0,1,0,1407,139,0,1)" aria-hidden="true"><img class="app peak" src="assets/studio/peak-{l}.webp" width="700" height="1163" alt=""><img class="app quick" src="assets/studio/quick-{l}.webp" width="420" height="586" alt=""></div></div></div><div class="hero-copy"><p class="eyebrow">{e(c['eyebrow'])}</p><h1>{title}</h1><p class="lead">{e(c['intro'])}</p><div class="hero-actions"><a class="primary" href="#catalog">{e(c['browse'])} <span aria-hidden="true">↘</span></a><a href="{GITHUB}">{e(c['github'])} <span aria-hidden="true">↗</span></a></div><div class="hero-meta"><span>{e(programs_word(n,l,c))}</span><span>macOS / Windows</span><span>RU / DE / EN</span></div></div></section>
+{demo_row(l,d)}
+<section id="marquee" class="ppk-section marquee-section" aria-labelledby="marquee-title"><h2 id="marquee-title">{e(MARQUEE[l]['title'])}</h2><p class="ppk-sub">{marquee_sub_html(l,n_apps)}</p>{marquee(d,l,actions)}</section>
 <section id="catalog" class="ppk-section" aria-labelledby="catalog-title"><div class="catalog-top"><div><p class="eyebrow">{e(c['platform'])} · macOS / Windows</p><h2 id="catalog-title">{e(c['all'])}</h2></div><span class="result-count" id="result-count" aria-live="polite">{n} / {n}</span></div>
 <div class="catalog-controls" hidden><div class="ppk-tabs" role="tablist" aria-label="{e(c['categories'])}">{tabs}</div><div class="catalog-filters"><div class="filters" role="group" aria-label="{e(c['platform'])}"><button type="button" data-filter="all" aria-pressed="true">{e(ALL_LABEL[l])}</button><button type="button" data-filter="macos" aria-pressed="false">macOS</button><button type="button" data-filter="windows" aria-pressed="false">Windows</button></div><label class="search"><span class="ppk-sr-only">{e(c['search'])}</span><input id="project-search" type="search" placeholder="{e(c['placeholder'])}" autocomplete="off"></label></div></div>
 <div class="projects" id="projects" role="tabpanel" aria-labelledby="tab-all">{''.join(cards)}</div><p class="empty" id="empty" hidden>{e(c['empty'])}</p><p class="ppk-sub catalog-note">{e(c['footer'])}</p></section></main>

@@ -1,8 +1,8 @@
 <p align="right"><a href="README.ru.md">Русский</a> · <a href="README.md">Deutsch</a> · <a href="README.en.md">English</a></p>
 
-<a href="https://popovantondev.github.io/popovantondev/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-de-dark.7985820e.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-de-light.a44fa315.webp" width="880" alt="popovantondev — 20 Anwendungen für macOS und Windows"></picture></a>
+<a href="https://popovantondev.github.io/popovantondev/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-de-dark.6a6d8db1.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-de-light.3509e362.webp" width="880" alt="popovantondev — 21 Anwendungen für macOS und Windows"></picture></a>
 
-Ich entwickle Desktop-Anwendungen fürs Lernen, für Medien und für alltägliche Aufgaben unter macOS und Windows. Im Katalog stehen derzeit 20 Anwendungen.
+Ich entwickle Desktop-Anwendungen fürs Lernen, für Medien und für alltägliche Aufgaben unter macOS und Windows. Im Katalog stehen derzeit 21 Anwendungen.
 
 **[→ Anwendungen und Anleitungen entdecken](https://popovantondev.github.io/popovantondev/index.html)**
 
@@ -12,6 +12,8 @@ Ich entwickle Desktop-Anwendungen fürs Lernen, für Medien und für alltäglich
 <a href="https://popovantondev.github.io/PeakMP3/index.html#demo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-peakmp3-de-dark.7c835ea5.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-peakmp3-de-light.f1772716.webp" width="412" alt="PeakMP3 im Browser testen"></picture></a>
 <a href="https://popovantondev.github.io/VirtualPianoArranger/play-de.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-piano-de-dark.236ddd43.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-piano-de-light.bf0893ed.webp" width="412" alt="Virtual Piano Arranger — Klavier im Browser spielen"></picture></a>
 </p>
+
+**▶ [Mission Praktikum — jetzt im Browser spielen](https://popovantondev.github.io/mission-praktikum/play/index.html)**
 
 ## Alle Anwendungen
 
@@ -55,6 +57,12 @@ Ich entwickle Desktop-Anwendungen fürs Lernen, für Medien und für alltäglich
 <a href="https://popovantondev.github.io/Kartoteka/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/card-Kartoteka-de-dark.6dfc6cea.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/card-Kartoteka-de-light.4c40c0a0.webp" width="412" alt="Kartoteka — Kontakte, Sammlungen und Listen auf Ihrem eigenen Computer"></picture></a>
 </p>
 
+### Spiele
+
+<p>
+<a href="https://popovantondev.github.io/mission-praktikum/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/card-mission-praktikum-de-dark.69c73736.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/card-mission-praktikum-de-light.b0a503f1.webp" width="412" alt="Mission Praktikum — 3D-Spiel im Browser"></picture></a>
+</p>
+
 <details>
 <summary>Links zu Download, Anleitung und Fehlermeldung</summary>
 
@@ -80,6 +88,7 @@ Ich entwickle Desktop-Anwendungen fürs Lernen, für Medien und für alltäglich
 | [PeakMP3](https://popovantondev.github.io/PeakMP3/index.html) | Windows 7 SP1 / 10 / 11 · x86 / x64<br>Vorabversion 0.16.0 | [Herunterladen](https://github.com/popovantondev/YouTubeDownloader/releases/tag/v2.6.0) · [Quellcode](https://github.com/popovantondev/PeakMP3) · [Anleitung](https://popovantondev.github.io/PeakMP3/Guide-de.html) · [Im Browser testen](https://popovantondev.github.io/PeakMP3/index.html#demo) · [Fehler melden](https://github.com/popovantondev/PeakMP3/issues/new) |
 | [Kartoteka](https://popovantondev.github.io/Kartoteka/index.html) | Windows 11 · x64<br>Release 0.5.0 | [Herunterladen](https://github.com/popovantondev/Kartoteka/releases/tag/v0.5.0) · [Quellcode](https://github.com/popovantondev/Kartoteka) · [Anleitung](https://popovantondev.github.io/Kartoteka/Guide-de.html) · [Fehler melden](https://github.com/popovantondev/Kartoteka/issues/new) |
 | [Lektien Player](https://popovantondev.github.io/LektienPlayer/index.html) | macOS 15+ · Apple Silicon<br>Nur Quellcode | [Quellcode](https://github.com/popovantondev/LektienPlayer) · [Anleitung](https://popovantondev.github.io/LektienPlayer/Guide-de.html) · [Fehler melden](https://github.com/popovantondev/LektienPlayer/issues/new) |
+| [Mission Praktikum](https://popovantondev.github.io/mission-praktikum/index.html) | Browser · Desktop<br>Browserspiel | [Jetzt spielen](https://popovantondev.github.io/mission-praktikum/play/index.html) · [Quellcode](https://github.com/popovantondev/mission-praktikum) · [Fehler melden](https://github.com/popovantondev/mission-praktikum/issues/new/choose) |
 
 *PeakMP3 wird im Installationspaket von YouTube Downloader ausgeliefert; der Download-Link von PeakMP3 führt deshalb zum Release von YouTube Downloader.*
 
@@ -97,6 +106,6 @@ Für Fragen oder Fehlerberichte nutzen Sie „Fehler melden“ in der Zeile der 
 
 ### Technologien
 
-C# · Python · Swift · WPF · PySide6 · .NET · [JavaScript — Quick Answer](https://popovantondev.github.io/QuickAnswer/index.html) · SwiftUI · Ruby · AppKit · PowerShell · Rust · egui · SQLite
+C# · Python · Swift · WPF · PySide6 · [JavaScript — Quick Answer](https://popovantondev.github.io/QuickAnswer/index.html) · .NET · SwiftUI · Ruby · AppKit · PowerShell · Rust · egui · SQLite · Babylon.js
 
 Vor der Nutzung die Anleitung und Release-Hinweise lesen.
