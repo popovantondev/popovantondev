@@ -14,7 +14,7 @@
 </p>
 
 <p>
-<a href="https://popovantondev.github.io/mission-praktikum/play/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/wide-mission-praktikum-ru-dark.951ad2e9.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/wide-mission-praktikum-ru-light.827f108c.webp" width="828" alt="Играть в Mission Praktikum в браузере"></picture></a>
+<a href="https://popovantondev.github.io/mission-praktikum/play/index.html"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-mission-praktikum-ru-dark.79e28b97.webp"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-mission-praktikum-ru-light.14ddddce.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/wide-mission-praktikum-ru-dark.951ad2e9.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/wide-mission-praktikum-ru-light.827f108c.webp" width="828" alt="Играть в Mission Praktikum в браузере"></picture></a>
 </p>
 
 ## Все программы

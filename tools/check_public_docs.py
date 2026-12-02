@@ -117,6 +117,14 @@ def profile_picture(manifest,raw,kind,l,href):
     light,dark=pick('light'),pick('dark')
     if not light or not dark:raise ValueError(f'{PROFILE_MANIFEST}: no {kind} picture for {l} in both themes')
     return f'<a href="{escape(href)}"><picture><source media="(prefers-color-scheme: dark)" srcset="{raw+dark["path"]}"><img src="{raw+light["path"]}" width="{light["width"]}" alt="{escape(light["alt"])}"></picture></a>'
+def profile_wide_picture(manifest,raw,kind,narrow,l,href):
+    """Long card on desktop, the ordinary demo card on a phone (<= 600 px): first matching <source> wins."""
+    pick=lambda k,theme:next((i for i in manifest['images'] if i['kind']==k and i['lang']==l and i['theme']==theme),None)
+    wl,wd,nl,nd=pick(kind,'light'),pick(kind,'dark'),pick(narrow,'light'),pick(narrow,'dark')
+    if not all((wl,wd,nl,nd)):raise ValueError(f'{PROFILE_MANIFEST}: no {kind}/{narrow} pictures for {l} in both themes')
+    return (f'<a href="{escape(href)}"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="{raw+nd["path"]}">'
+            f'<source media="(max-width: 600px)" srcset="{raw+nl["path"]}"><source media="(prefers-color-scheme: dark)" srcset="{raw+wd["path"]}">'
+            f'<img src="{raw+wl["path"]}" width="{wl["width"]}" alt="{escape(wl["alt"])}"></picture></a>')
 def profile_readme(d,l):
     sys.path.insert(0,str(ROOT/'tools'))
     from catalog_page import apps_count,marquee_sub,CATS,GAME,DEMO,games,total
@@ -139,7 +147,7 @@ def profile_readme(d,l):
         # Two cards side by side: PeakMP3 on the left, the piano on the right (they wrap under each other on a phone).
         out+=[f'## {copy["try"]}','','<p>',profile_picture(manifest,raw,'demo-peakmp3',l,demo),profile_picture(manifest,raw,'demo-piano',l,piano),'</p>','']
         # Browser games: one long card as wide as the two demos together, on its own line under them (Anton 02.12).
-        if games(d):out+=['<p>',*[profile_picture(manifest,raw,'wide-'+g['repo'],l,g['play_url']) for g in games(d)],'</p>','']
+        if games(d):out+=['<p>',*[profile_wide_picture(manifest,raw,'wide-'+g['repo'],'demo-'+g['repo'],l,g['play_url']) for g in games(d)],'</p>','']
     out+=[f'## {copy["all"]}','']
     for category in ('lernen','medien','werkzeuge','daten','spiele'):
         cards=[p for p in d['projects']+games(d) if d['catalog_categories'][p['repo']]==category]

@@ -77,6 +77,7 @@ class ProfileReadmeTests(unittest.TestCase):
             for g in self.data.get('catalog_games',[]):                         # browser games: a long card (width of both demos) under them
                 wide=re.search(r'<p>\n(<a href="'+re.escape(g['play_url'])+r'"><picture>[^\n]*)\n</p>',text)
                 self.assertIsNotNone(wide,l);self.assertIn('wide-'+g['repo']+'-'+l+'-light.',wide.group(1));self.assertIn('width="828"',wide.group(1))
+                self.assertIn('<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-'+g['repo']+'-'+l+'-light.',wide.group(1))   # one ordinary card on a phone
                 self.assertLess(text.index('demo-piano-'),text.index('wide-'+g['repo']))
             self.assertIn('/PeakMP3/',cells[0]);self.assertTrue(cells[0].startswith('<a href="https://popovantondev.github.io/PeakMP3/'))
             self.assertIn('demo-peakmp3-'+l+'-light.',cells[0])
@@ -102,7 +103,8 @@ class ProfileReadmeTests(unittest.TestCase):
             self.assertLessEqual((self.root/image['path']).stat().st_size,limits[image['kind'].split('-')[0]],image['path'])
         for l in docs.LANGS:
             for theme in ('light','dark'):
-                total=sum(i['bytes'] for i in manifest['images'] if i['lang']==l and i['theme']==theme)
+                phone_only={'demo-'+g['repo'] for g in self.data.get('catalog_games',[])}      # a viewer loads the long card or its phone card, never both
+                total=sum(i['bytes'] for i in manifest['images'] if i['lang']==l and i['theme']==theme and i['kind'] not in phone_only)
                 self.assertLess(total,230*1000,(l,theme))     # 200 KB until 02.12; +30 KB for the long game card Anton asked for
     def test_stale_banner_number_is_reported(self):
         import copy
