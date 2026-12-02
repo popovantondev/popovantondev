@@ -13,7 +13,9 @@
 <a href="https://popovantondev.github.io/VirtualPianoArranger/play-ru.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-piano-ru-dark.836d135b.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-piano-ru-light.b97a4184.webp" width="412" alt="Virtual Piano Arranger — Играть на пианино в браузере"></picture></a>
 </p>
 
-**▶ [Mission Praktikum — играть прямо сейчас](https://popovantondev.github.io/mission-praktikum/play/index.html)**
+<p>
+<a href="https://popovantondev.github.io/mission-praktikum/play/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/wide-mission-praktikum-ru-dark.951ad2e9.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/wide-mission-praktikum-ru-light.827f108c.webp" width="828" alt="Играть в Mission Praktikum в браузере"></picture></a>
+</p>
 
 ## Все программы
 

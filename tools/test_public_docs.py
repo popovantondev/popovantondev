@@ -74,8 +74,10 @@ class ProfileReadmeTests(unittest.TestCase):
             self.assertIsNotNone(row,l)
             cells=row.group(1).split('\n')
             self.assertEqual(len(cells),2,l)
-            for g in self.data.get('catalog_games',[]):                         # browser games: a text link right under the two demos
-                self.assertIn('**▶ ['+g['name']+' — ',text);self.assertLess(text.index('demo-piano-'),text.index(g['play_url']))
+            for g in self.data.get('catalog_games',[]):                         # browser games: a long card (width of both demos) under them
+                wide=re.search(r'<p>\n(<a href="'+re.escape(g['play_url'])+r'"><picture>[^\n]*)\n</p>',text)
+                self.assertIsNotNone(wide,l);self.assertIn('wide-'+g['repo']+'-'+l+'-light.',wide.group(1));self.assertIn('width="828"',wide.group(1))
+                self.assertLess(text.index('demo-piano-'),text.index('wide-'+g['repo']))
             self.assertIn('/PeakMP3/',cells[0]);self.assertTrue(cells[0].startswith('<a href="https://popovantondev.github.io/PeakMP3/'))
             self.assertIn('demo-peakmp3-'+l+'-light.',cells[0])
             self.assertTrue(cells[1].startswith('<a href="https://popovantondev.github.io/VirtualPianoArranger/play-'+l+'.html"'))
@@ -87,7 +89,7 @@ class ProfileReadmeTests(unittest.TestCase):
         for l in docs.LANGS:
             text=docs.profile_readme(self.data,l)
             pictures=re.findall(r'<picture>.*?</picture>',text)
-            self.assertEqual(len(pictures),1+2+len(self.data['projects'])+len(self.data.get('catalog_games',[])),l)      # banner, two demos, one card per program and per browser game
+            self.assertEqual(len(pictures),1+2+len(self.data['projects'])+2*len(self.data.get('catalog_games',[])),l)      # banner, two demos, one card per program; a long card and a card per browser game
             for picture in pictures:
                 self.assertRegex(picture,r'<source media="\(prefers-color-scheme: dark\)" srcset="https://raw\.githubusercontent\.com/popovantondev/popovantondev/main/docs/readme/[^"]+-'+l+r'-dark\.[0-9a-f]{8}\.webp">')
                 self.assertRegex(picture,r'<img src="[^"]+-'+l+r'-light\.[0-9a-f]{8}\.webp" width="\d+" alt="[^"]{8,}">')
@@ -95,13 +97,13 @@ class ProfileReadmeTests(unittest.TestCase):
             self.assertNotIn('<table',text.split('<details>')[0])                 # no table above the text-only link list
     def test_profile_readme_uses_light_images_in_the_budget_of_the_brief(self):
         manifest=json.loads((self.root/'docs'/'readme'/'manifest.json').read_text(encoding='utf-8'))
-        limits={'banner':50_000,'demo':15_000,'card':7_000}
+        limits={'banner':50_000,'demo':15_000,'card':7_000,'wide':26_000}
         for image in manifest['images']:
             self.assertLessEqual((self.root/image['path']).stat().st_size,limits[image['kind'].split('-')[0]],image['path'])
         for l in docs.LANGS:
             for theme in ('light','dark'):
                 total=sum(i['bytes'] for i in manifest['images'] if i['lang']==l and i['theme']==theme)
-                self.assertLess(total,200*1000,(l,theme))
+                self.assertLess(total,230*1000,(l,theme))     # 200 KB until 02.12; +30 KB for the long game card Anton asked for
     def test_stale_banner_number_is_reported(self):
         import copy
         fewer=copy.deepcopy(self.data);fewer['projects']=fewer['projects'][:-1]

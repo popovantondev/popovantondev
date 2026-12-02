@@ -138,8 +138,8 @@ def profile_readme(d,l):
         piano=f'https://popovantondev.github.io/VirtualPianoArranger/play-{l}.html'
         # Two cards side by side: PeakMP3 on the left, the piano on the right (they wrap under each other on a phone).
         out+=[f'## {copy["try"]}','','<p>',profile_picture(manifest,raw,'demo-peakmp3',l,demo),profile_picture(manifest,raw,'demo-piano',l,piano),'</p>','']
-        # Browser games: a bold text link (the README picture budget of 200 KB has no room for a third demo picture).
-        out+=[f'**▶ [{g["name"]} — {DEMO["game"]["title"][l][1]}]({g["play_url"]})**' for g in games(d)]+([''] if games(d) else [])
+        # Browser games: one long card as wide as the two demos together, on its own line under them (Anton 02.12).
+        if games(d):out+=['<p>',*[profile_picture(manifest,raw,'wide-'+g['repo'],l,g['play_url']) for g in games(d)],'</p>','']
     out+=[f'## {copy["all"]}','']
     for category in ('lernen','medien','werkzeuge','daten','spiele'):
         cards=[p for p in d['projects']+games(d) if d['catalog_categories'][p['repo']]==category]

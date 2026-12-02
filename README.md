@@ -13,7 +13,9 @@ Ich entwickle Desktop-Anwendungen fürs Lernen, für Medien und für alltäglich
 <a href="https://popovantondev.github.io/VirtualPianoArranger/play-de.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-piano-de-dark.236ddd43.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-piano-de-light.bf0893ed.webp" width="412" alt="Virtual Piano Arranger — Klavier im Browser spielen"></picture></a>
 </p>
 
-**▶ [Mission Praktikum — jetzt im Browser spielen](https://popovantondev.github.io/mission-praktikum/play/index.html)**
+<p>
+<a href="https://popovantondev.github.io/mission-praktikum/play/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/wide-mission-praktikum-de-dark.8195fb49.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/wide-mission-praktikum-de-light.94b6d05f.webp" width="828" alt="Mission Praktikum im Browser spielen"></picture></a>
+</p>
 
 ## Alle Anwendungen
 
