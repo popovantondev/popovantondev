@@ -13,7 +13,9 @@ I build desktop tools for studying, working with media and managing everyday tas
 <a href="https://popovantondev.github.io/VirtualPianoArranger/play-en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-piano-en-dark.55b479a1.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/demo-piano-en-light.f8d4aa93.webp" width="412" alt="Virtual Piano Arranger — Play the piano in your browser"></picture></a>
 </p>
 
-**▶ [Mission Praktikum — play it now in your browser](https://popovantondev.github.io/mission-praktikum/play/index.html)**
+<p>
+<a href="https://popovantondev.github.io/mission-praktikum/play/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/wide-mission-praktikum-en-dark.6b0a33c4.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/wide-mission-praktikum-en-light.d37aad2b.webp" width="828" alt="Play Mission Praktikum in the browser"></picture></a>
+</p>
 
 ## All applications
 
