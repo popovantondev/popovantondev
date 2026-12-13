@@ -1857,9 +1857,9 @@
         "en": "A small 3D browser game: a ball rolls through the Alps — jumps, dash, log piles, cows and a sheep. No installation."
       },
       "requirements": {
-        "ru": "Свежий браузер на компьютере с WebGL (Chrome, Edge или Safari). Пока только на компьютере; телефоны и планшеты — позже. Тексты в игре — на немецком.",
-        "de": "Aktueller Desktop-Browser mit WebGL (Chrome, Edge oder Safari). Vorerst nur am Computer; Handys und Tablets folgen später. Spieltexte auf Deutsch.",
-        "en": "A current desktop browser with WebGL (Chrome, Edge or Safari). Desktop only for now; phones and tablets will follow later. In-game text is German."
+        "ru": "Свежий браузер с WebGL (Chrome, Edge или Safari): компьютер, телефон или планшет (сенсорное управление, экран горизонтально). Тексты в игре — на немецком.",
+        "de": "Aktueller Browser mit WebGL (Chrome, Edge oder Safari): Computer, Handy oder Tablet (Touch-Steuerung im Querformat). Spieltexte auf Deutsch.",
+        "en": "A current browser with WebGL (Chrome, Edge or Safari): computer, phone or tablet (touch controls, landscape). In-game text is German."
       }
     }
   ]

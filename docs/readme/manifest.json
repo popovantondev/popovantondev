@@ -1445,121 +1445,121 @@
    "kind": "wide-mission-praktikum",
    "lang": "ru",
    "theme": "light",
-   "path": "docs/readme/wide-mission-praktikum-ru-light.36b418b2.webp",
+   "path": "docs/readme/wide-mission-praktikum-ru-light.8b5adfbe.webp",
    "width": 828,
    "height": 120,
    "alt": "Играть в Mission Praktikum в браузере",
-   "bytes": 24800
+   "bytes": 25832
   },
   {
    "kind": "wide-mission-praktikum",
    "lang": "ru",
    "theme": "dark",
-   "path": "docs/readme/wide-mission-praktikum-ru-dark.ad94457b.webp",
+   "path": "docs/readme/wide-mission-praktikum-ru-dark.df3cb560.webp",
    "width": 828,
    "height": 120,
    "alt": "Играть в Mission Praktikum в браузере",
-   "bytes": 24620
+   "bytes": 25468
   },
   {
    "kind": "wide-mission-praktikum",
    "lang": "de",
    "theme": "light",
-   "path": "docs/readme/wide-mission-praktikum-de-light.6d353c22.webp",
+   "path": "docs/readme/wide-mission-praktikum-de-light.7d630294.webp",
    "width": 828,
    "height": 120,
    "alt": "Mission Praktikum im Browser spielen",
-   "bytes": 24800
+   "bytes": 25420
   },
   {
    "kind": "wide-mission-praktikum",
    "lang": "de",
    "theme": "dark",
-   "path": "docs/readme/wide-mission-praktikum-de-dark.88998b13.webp",
+   "path": "docs/readme/wide-mission-praktikum-de-dark.74867b63.webp",
    "width": 828,
    "height": 120,
    "alt": "Mission Praktikum im Browser spielen",
-   "bytes": 24982
+   "bytes": 25822
   },
   {
    "kind": "wide-mission-praktikum",
    "lang": "en",
    "theme": "light",
-   "path": "docs/readme/wide-mission-praktikum-en-light.b12b54be.webp",
+   "path": "docs/readme/wide-mission-praktikum-en-light.25f58e8f.webp",
    "width": 828,
    "height": 120,
    "alt": "Play Mission Praktikum in the browser",
-   "bytes": 24470
+   "bytes": 25764
   },
   {
    "kind": "wide-mission-praktikum",
    "lang": "en",
    "theme": "dark",
-   "path": "docs/readme/wide-mission-praktikum-en-dark.6305de90.webp",
+   "path": "docs/readme/wide-mission-praktikum-en-dark.2b5090d4.webp",
    "width": 828,
    "height": 120,
    "alt": "Play Mission Praktikum in the browser",
-   "bytes": 24452
+   "bytes": 25406
   },
   {
    "kind": "demo-mission-praktikum",
    "lang": "ru",
    "theme": "light",
-   "path": "docs/readme/demo-mission-praktikum-ru-light.14ddddce.webp",
+   "path": "docs/readme/demo-mission-praktikum-ru-light.d94fe613.webp",
    "width": 412,
    "height": 120,
    "alt": "Играть в Mission Praktikum в браузере",
-   "bytes": 14198
+   "bytes": 14584
   },
   {
    "kind": "demo-mission-praktikum",
    "lang": "ru",
    "theme": "dark",
-   "path": "docs/readme/demo-mission-praktikum-ru-dark.79e28b97.webp",
+   "path": "docs/readme/demo-mission-praktikum-ru-dark.9eeae2d6.webp",
    "width": 412,
    "height": 120,
    "alt": "Играть в Mission Praktikum в браузере",
-   "bytes": 14470
+   "bytes": 14850
   },
   {
    "kind": "demo-mission-praktikum",
    "lang": "de",
    "theme": "light",
-   "path": "docs/readme/demo-mission-praktikum-de-light.9fc72204.webp",
+   "path": "docs/readme/demo-mission-praktikum-de-light.02193666.webp",
    "width": 412,
    "height": 120,
    "alt": "Mission Praktikum im Browser spielen",
-   "bytes": 13808
+   "bytes": 14112
   },
   {
    "kind": "demo-mission-praktikum",
    "lang": "de",
    "theme": "dark",
-   "path": "docs/readme/demo-mission-praktikum-de-dark.98e9a22f.webp",
+   "path": "docs/readme/demo-mission-praktikum-de-dark.0d32224c.webp",
    "width": 412,
    "height": 120,
    "alt": "Mission Praktikum im Browser spielen",
-   "bytes": 14008
+   "bytes": 14400
   },
   {
    "kind": "demo-mission-praktikum",
    "lang": "en",
    "theme": "light",
-   "path": "docs/readme/demo-mission-praktikum-en-light.f663da60.webp",
+   "path": "docs/readme/demo-mission-praktikum-en-light.c4f7f433.webp",
    "width": 412,
    "height": 120,
    "alt": "Play Mission Praktikum in the browser",
-   "bytes": 14100
+   "bytes": 14798
   },
   {
    "kind": "demo-mission-praktikum",
    "lang": "en",
    "theme": "dark",
-   "path": "docs/readme/demo-mission-praktikum-en-dark.1e3b20f6.webp",
+   "path": "docs/readme/demo-mission-praktikum-en-dark.c4026b17.webp",
    "width": 412,
    "height": 120,
    "alt": "Play Mission Praktikum in the browser",
-   "bytes": 13714
+   "bytes": 14350
   }
  ],
  "previews": [
