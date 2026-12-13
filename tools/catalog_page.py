@@ -93,7 +93,7 @@ DEMO={
  'game':dict(
   eyebrow='MISSION PRAKTIKUM · 3D · BROWSER',
   title={'ru':('Mission Praktikum','играть прямо сейчас'),'de':('Mission Praktikum','jetzt im Browser spielen'),'en':('Mission Praktikum','play it now in your browser')},
-  sub={'ru':('Шар катится по Альпам · прыжки · спринт · коровы','Пока только на компьютере · JavaScript · Babylon.js'),'de':('Eine Kugel rollt durch die Alpen · Sprünge · Sprint · Kühe','Vorerst nur am Computer · JavaScript · Babylon.js'),'en':('A ball rolls through the Alps · jumps · dash · cows','Desktop only for now · JavaScript · Babylon.js')},
+  sub={'ru':('Шар катится по Альпам · прыжки · спринт · коровы','Компьютер, телефон и планшет · JavaScript · Babylon.js'),'de':('Eine Kugel rollt durch die Alpen · Sprünge · Sprint · Kühe','Computer, Handy und Tablet · JavaScript · Babylon.js'),'en':('A ball rolls through the Alps · jumps · dash · cows','Computer, phone and tablet · JavaScript · Babylon.js')},
   button={'ru':'▶ Играть сейчас','de':'▶ Jetzt spielen','en':'▶ Play now'},
   alt={'ru':'Играть сейчас','de':'Jetzt spielen','en':'Play now'},name='Mission Praktikum')}
 
