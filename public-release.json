@@ -1847,7 +1847,7 @@
     {
       "name": "Mission Praktikum",
       "repo": "mission-praktikum",
-      "platform": "Browser · Desktop",
+      "platform": "Browser · Desktop · Mobile",
       "source_url": "https://github.com/popovantondev/mission-praktikum",
       "play_url": "https://popovantondev.github.io/mission-praktikum/play/index.html",
       "feedback_url": "https://github.com/popovantondev/mission-praktikum/issues/new/choose",
