@@ -172,11 +172,11 @@ class KitProgramsTests(unittest.TestCase):
 
 
 class RealProfileDataTests(unittest.TestCase):
-    def test_all_twenty_programs_with_category_stack_and_urls(self):
+    def test_all_programs_with_category_stack_and_urls(self):
         d = json.loads((ROOT / 'public-release.json').read_text(encoding='utf-8'))
         items, _ = read_programs(KIT / 'programs.js')
         self.assertEqual([i['repo'] for i in items], [p['repo'] for p in d['projects']])
-        self.assertEqual(len(items), 20)
+        self.assertEqual(len(items), 19)
         self.assertIn('VirtualPianoArranger', [i['repo'] for i in items])
         for i in items:
             self.assertIn(i['category'], ('lernen', 'medien', 'werkzeuge', 'daten'), i['repo'])

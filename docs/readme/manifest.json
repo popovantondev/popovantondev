@@ -1,15 +1,15 @@
 {
- "programs": 21,
+ "programs": 20,
  "images": [
   {
    "kind": "banner",
    "lang": "ru",
    "theme": "light",
-   "path": "docs/readme/banner-ru-light.84189951.webp",
+   "path": "docs/readme/banner-ru-light.b3e47067.webp",
    "width": 880,
    "height": 260,
-   "alt": "popovantondev — 21 приложение для macOS и Windows",
-   "bytes": 35024
+   "alt": "popovantondev — 20 приложений для macOS и Windows",
+   "bytes": 45954
   },
   {
    "kind": "demo-peakmp3",
@@ -182,16 +182,6 @@
    "bytes": 6140
   },
   {
-   "kind": "card-AppH",
-   "lang": "ru",
-   "theme": "light",
-   "path": "docs/readme/card-AppH-ru-light.c370f639.webp",
-   "width": 412,
-   "height": 112,
-   "alt": "AppH — Расширение Edge и экспериментальные исходники Desktop",
-   "bytes": 6992
-  },
-  {
    "kind": "card-AppE",
    "lang": "ru",
    "theme": "light",
@@ -235,11 +225,11 @@
    "kind": "banner",
    "lang": "de",
    "theme": "light",
-   "path": "docs/readme/banner-de-light.3509e362.webp",
+   "path": "docs/readme/banner-de-light.3dd9f996.webp",
    "width": 880,
    "height": 260,
-   "alt": "popovantondev — 21 Anwendungen für macOS und Windows",
-   "bytes": 35486
+   "alt": "popovantondev — 20 Anwendungen für macOS und Windows",
+   "bytes": 46016
   },
   {
    "kind": "demo-peakmp3",
@@ -412,16 +402,6 @@
    "bytes": 6582
   },
   {
-   "kind": "card-AppH",
-   "lang": "de",
-   "theme": "light",
-   "path": "docs/readme/card-AppH-de-light.a381fb44.webp",
-   "width": 412,
-   "height": 112,
-   "alt": "AppH — Edge-Erweiterung und experimenteller Desktop-Quellcode",
-   "bytes": 6912
-  },
-  {
    "kind": "card-AppE",
    "lang": "de",
    "theme": "light",
@@ -465,11 +445,11 @@
    "kind": "banner",
    "lang": "en",
    "theme": "light",
-   "path": "docs/readme/banner-en-light.352d129a.webp",
+   "path": "docs/readme/banner-en-light.2fd0ac2c.webp",
    "width": 880,
    "height": 260,
-   "alt": "popovantondev — 21 applications for macOS and Windows",
-   "bytes": 37300
+   "alt": "popovantondev — 20 applications for macOS and Windows",
+   "bytes": 45644
   },
   {
    "kind": "demo-peakmp3",
@@ -642,16 +622,6 @@
    "bytes": 6104
   },
   {
-   "kind": "card-AppH",
-   "lang": "en",
-   "theme": "light",
-   "path": "docs/readme/card-AppH-en-light.7a255715.webp",
-   "width": 412,
-   "height": 112,
-   "alt": "AppH — Edge extension and experimental Desktop source",
-   "bytes": 6900
-  },
-  {
    "kind": "card-AppE",
    "lang": "en",
    "theme": "light",
@@ -695,11 +665,11 @@
    "kind": "banner",
    "lang": "ru",
    "theme": "dark",
-   "path": "docs/readme/banner-ru-dark.912566e0.webp",
+   "path": "docs/readme/banner-ru-dark.f71378a9.webp",
    "width": 880,
    "height": 260,
-   "alt": "popovantondev — 21 приложение для macOS и Windows",
-   "bytes": 34614
+   "alt": "popovantondev — 20 приложений для macOS и Windows",
+   "bytes": 45948
   },
   {
    "kind": "demo-peakmp3",
@@ -872,16 +842,6 @@
    "bytes": 6164
   },
   {
-   "kind": "card-AppH",
-   "lang": "ru",
-   "theme": "dark",
-   "path": "docs/readme/card-AppH-ru-dark.ea887067.webp",
-   "width": 412,
-   "height": 112,
-   "alt": "AppH — Расширение Edge и экспериментальные исходники Desktop",
-   "bytes": 6966
-  },
-  {
    "kind": "card-AppE",
    "lang": "ru",
    "theme": "dark",
@@ -925,11 +885,11 @@
    "kind": "banner",
    "lang": "de",
    "theme": "dark",
-   "path": "docs/readme/banner-de-dark.6a6d8db1.webp",
+   "path": "docs/readme/banner-de-dark.8ff56b6e.webp",
    "width": 880,
    "height": 260,
-   "alt": "popovantondev — 21 Anwendungen für macOS und Windows",
-   "bytes": 36230
+   "alt": "popovantondev — 20 Anwendungen für macOS und Windows",
+   "bytes": 45984
   },
   {
    "kind": "demo-peakmp3",
@@ -1102,16 +1062,6 @@
    "bytes": 6608
   },
   {
-   "kind": "card-AppH",
-   "lang": "de",
-   "theme": "dark",
-   "path": "docs/readme/card-AppH-de-dark.921d9803.webp",
-   "width": 412,
-   "height": 112,
-   "alt": "AppH — Edge-Erweiterung und experimenteller Desktop-Quellcode",
-   "bytes": 6852
-  },
-  {
    "kind": "card-AppE",
    "lang": "de",
    "theme": "dark",
@@ -1155,11 +1105,11 @@
    "kind": "banner",
    "lang": "en",
    "theme": "dark",
-   "path": "docs/readme/banner-en-dark.8b20730b.webp",
+   "path": "docs/readme/banner-en-dark.e14504a0.webp",
    "width": 880,
    "height": 260,
-   "alt": "popovantondev — 21 applications for macOS and Windows",
-   "bytes": 35976
+   "alt": "popovantondev — 20 applications for macOS and Windows",
+   "bytes": 45454
   },
   {
    "kind": "demo-peakmp3",
@@ -1330,16 +1280,6 @@
    "height": 112,
    "alt": "AppB — Records Windows system audio from the tray",
    "bytes": 6130
-  },
-  {
-   "kind": "card-AppH",
-   "lang": "en",
-   "theme": "dark",
-   "path": "docs/readme/card-AppH-en-dark.9662d2a1.webp",
-   "width": 412,
-   "height": 112,
-   "alt": "AppH — Edge extension and experimental Desktop source",
-   "bytes": 6866
   },
   {
    "kind": "card-AppE",
@@ -1920,30 +1860,6 @@
    "lang": "en",
    "theme": "light",
    "path": "docs/readme/preview-en-light.4f2d744b.webp",
-   "width": 880,
-   "height": 516
-  },
-  {
-   "repo": "AppH",
-   "lang": "ru",
-   "theme": "light",
-   "path": "docs/readme/preview-ru-light.f9f4cb06.webp",
-   "width": 880,
-   "height": 516
-  },
-  {
-   "repo": "AppH",
-   "lang": "de",
-   "theme": "light",
-   "path": "docs/readme/preview-de-light.a7b68f29.webp",
-   "width": 880,
-   "height": 516
-  },
-  {
-   "repo": "AppH",
-   "lang": "en",
-   "theme": "light",
-   "path": "docs/readme/preview-en-light.d823d2ae.webp",
    "width": 880,
    "height": 516
   },

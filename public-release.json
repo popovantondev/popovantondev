@@ -1172,97 +1172,6 @@
     },
     {
       "schema_version": 1,
-      "name": "AppH",
-      "repo": "AppH",
-      "version": "1.9.0",
-      "platform": "Edge · Chrome · Windows",
-      "status": "release",
-      "tag": "v1.9.0",
-      "source_url": "https://github.com/popovantondev/AppH",
-      "release_url": "https://github.com/popovantondev/AppH/releases/tag/v1.9.0",
-      "description": {
-        "ru": "Расширение 1.9.0 для Edge и Chrome (Groq, Gemini, ChatGPT и Claude через локальный мост, умные модели и необязательная офлайн-модель) и AppH Desktop 0.3 — программа для Windows: те же модели и клавиши в любом окне.",
-        "de": "Erweiterung 1.9.0 für Edge und Chrome (Groq, Gemini, ChatGPT und Claude über eine lokale Bridge, kluge Modelle und optionales Offline-Modell) und AppH Desktop 0.3, ein Windows-Programm: dieselben Modelle und Tasten in jedem Fenster.",
-        "en": "Extension 1.9.0 for Edge and Chrome (Groq, Gemini, ChatGPT and Claude through a local bridge, smart models and an optional offline model) and AppH Desktop 0.3, a Windows program with the same models and keys in any window."
-      },
-      "requirements": {
-        "ru": "Microsoft Edge или Google Chrome, распакованное расширение и собственные ключи Groq/Gemini. Для ChatGPT и Claude — Node.js, Codex CLI или Claude Code с входом по подписке и локальный мост; офлайн-модель (по желанию) занимает несколько ГБ. Desktop: Windows 10/11 с .NET Framework 4.8, без установки; EXE не подписан. Вопросы и снимки отправляются провайдеру.",
-        "de": "Microsoft Edge oder Google Chrome, entpackte Erweiterung und eigene Groq/Gemini-Schlüssel. Für ChatGPT und Claude: Node.js, Codex CLI bzw. Claude Code mit Abo-Anmeldung und die lokale Bridge; das optionale Offline-Modell braucht einige GB. Desktop: Windows 10/11 mit .NET Framework 4.8, ohne Installation; EXE nicht signiert. Fragen und Bilder gehen an den Anbieter.",
-        "en": "Microsoft Edge or Google Chrome, the unpacked extension and your own Groq/Gemini keys. For ChatGPT and Claude: Node.js, Codex CLI or Claude Code signed in with your subscription, and the local bridge; the optional offline model needs a few GB. Desktop: Windows 10/11 with .NET Framework 4.8, no installation; the EXE is unsigned. Questions and images go to the provider."
-      },
-      "start": {
-        "ru": "Скачайте AppH-Extension-1.9.0.zip, распакуйте и загрузите папку edge-apph через edge://extensions или chrome://extensions (режим разработчика). Программа: AppHDesktop-0.3.0-windows.zip из релиза desktop-v0.3.0, запустите AppHDesktop.exe. Проверьте SHA-256.",
-        "de": "AppH-Extension-1.9.0.zip laden, entpacken und den Ordner edge-apph unter edge://extensions oder chrome://extensions (Entwicklermodus) laden. Programm: AppHDesktop-0.3.0-windows.zip aus dem Release desktop-v0.3.0, AppHDesktop.exe starten. SHA-256 prüfen.",
-        "en": "Download AppH-Extension-1.9.0.zip, extract it and load the edge-apph folder at edge://extensions or chrome://extensions (Developer mode). Program: AppHDesktop-0.3.0-windows.zip from release desktop-v0.3.0, run AppHDesktop.exe. Verify SHA-256."
-      },
-      "readmes": {
-        "en": [
-          "README.en.md"
-        ],
-        "ru": [
-          "README.ru.md"
-        ],
-        "de": [
-          "README.md"
-        ]
-      },
-      "guides": {
-        "ru": "docs/Guide-ru.html",
-        "de": "docs/Guide-de.html",
-        "en": "docs/Guide-en.html"
-      },
-      "help_url": "https://popovantondev.github.io/AppH/Guide-{lang}.html",
-      "feedback_url": "https://github.com/popovantondev/AppH/issues/new",
-      "assets": [
-        {
-          "name": "AppH-Extension-1.9.0.zip",
-          "size": 113080,
-          "sha256": "8b2900cee9ac632201ef2f3e4f6d45a76a22386444d7512892c323342626b740",
-          "url": "https://github.com/popovantondev/AppH/releases/download/v1.9.0/AppH-Extension-1.9.0.zip"
-        },
-        {
-          "name": "SHA256SUMS.txt",
-          "size": 99,
-          "sha256": "b0b883b905d08465e75b394491f6cf81c4fa3daba523e7f7e4ad4e44ac520b52",
-          "url": "https://github.com/popovantondev/AppH/releases/download/v1.9.0/SHA256SUMS.txt"
-        }
-      ],
-      "downloads": [],
-      "checksums": [
-        "SHA256SUMS.txt"
-      ],
-      "version_files": [
-        {
-          "path": "edge-apph/manifest.json",
-          "pattern": "\"version\"\\s*:\\s*\"([^\"]+)\""
-        }
-      ],
-      "edgeVersion": "1.9.0",
-      "desktopVersion": "0.3.0",
-      "desktopStatus": "compiled-exe-unsigned",
-      "compiledExecutable": true,
-      "license": "not-selected",
-      "source_preview_tag": "v1.7.8-desktop-0.1-preview",
-      "source_preview_url": "https://github.com/popovantondev/AppH/releases/tag/v1.7.8-desktop-0.1-preview",
-      "desktop_tag": "desktop-v0.3.0",
-      "desktop_release_url": "https://github.com/popovantondev/AppH/releases/tag/desktop-v0.3.0",
-      "desktop_assets": [
-        {
-          "name": "AppHDesktop-0.3.0-windows.zip",
-          "size": 82504,
-          "sha256": "5aaf28032ba8bf821061ba9980833deb78882dc681c56173166e63a398597444",
-          "url": "https://github.com/popovantondev/AppH/releases/download/desktop-v0.3.0/AppHDesktop-0.3.0-windows.zip"
-        },
-        {
-          "name": "AppHDesktop-SHA256SUMS.txt",
-          "size": 211,
-          "sha256": "292f73d7be02b64ff8145cec60200bb5f8b523b11da874c282d11bda5c4f4f25",
-          "url": "https://github.com/popovantondev/AppH/releases/download/desktop-v0.3.0/AppHDesktop-SHA256SUMS.txt"
-        }
-      ]
-    },
-    {
-      "schema_version": 1,
       "name": "AppE",
       "repo": "AppE",
       "version": "2.6.0",
@@ -1683,7 +1592,6 @@
     "VirtualPianoArranger": "assets/app-icons/VirtualPianoArranger.png",
     "AppB": "assets/app-icons/AppB.png",
     "AppA": "assets/app-icons/AppA.png",
-    "AppH": "assets/app-icons/AppH.png",
     "AppE": "assets/app-icons/AppE.png",
     "PeakMP3": "assets/app-icons/PeakMP3.svg",
     "Kartoteka": "assets/app-icons/Kartoteka.svg",
@@ -1706,7 +1614,6 @@
     "GitHubSync": "daten",
     "VirtualPianoArranger": "medien",
     "AppB": "medien",
-    "AppH": "lernen",
     "AppE": "medien",
     "PeakMP3": "medien",
     "Kartoteka": "daten",
@@ -1729,7 +1636,6 @@
     "GitHubSync": "C# · WPF",
     "VirtualPianoArranger": "Python · PySide6",
     "AppB": "C# · PowerShell",
-    "AppH": "C# · JavaScript",
     "AppE": "C# · JavaScript",
     "PeakMP3": "C# · .NET",
     "Kartoteka": "Rust · egui · SQLite",
@@ -1811,11 +1717,6 @@
       "ru": "https://popovantondev.github.io/AppB/index-ru.html",
       "de": "https://popovantondev.github.io/AppB/index.html",
       "en": "https://popovantondev.github.io/AppB/index-en.html"
-    },
-    "AppH": {
-      "ru": "https://popovantondev.github.io/AppH/index-ru.html",
-      "de": "https://popovantondev.github.io/AppH/index.html",
-      "en": "https://popovantondev.github.io/AppH/index-en.html"
     },
     "AppE": {
       "ru": "https://popovantondev.github.io/AppE/index-ru.html",

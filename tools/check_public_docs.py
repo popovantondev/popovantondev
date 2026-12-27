@@ -98,13 +98,11 @@ def shared_note(d,l):
     names={p['repo']:p['name'] for p in d['projects']}
     return [PROFILE_LABELS[l]['shared'].format(a=p['name'],b=names.get(p['shared_distribution']['repo'],p['shared_distribution']['repo'])) for p in d['projects'] if p.get('shared_distribution')]
 def built_with(d,l):
-    """Technologies from catalog_stacks, most used first; JavaScript keeps its link to AppH."""
+    """Technologies from catalog_stacks, most used first."""
     counts={}
     for stack in d['catalog_stacks'].values():
         for token in stack.split(' · '):counts[token]=counts.get(token,0)+1
-    quick=next(p for p in d['projects'] if p['repo']=='AppH')
-    site=program_site(quick,l,d.get('catalog_websites'))
-    return ' · '.join(f'[JavaScript — {quick["name"]}]({site})' if token=='JavaScript' else token for token in sorted(counts,key=lambda k:-counts[k]))
+    return ' · '.join(sorted(counts,key=lambda k:-counts[k]))
 PROFILE_MANIFEST='docs/readme/manifest.json'
 def profile_manifest():
     """Pictures of the profile README (built by GitHubPolish tools/readme_kit/profile_kit.py, committed here so this check runs alone)."""

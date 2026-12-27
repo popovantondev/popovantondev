@@ -110,7 +110,7 @@ class ProfileReadmeTests(unittest.TestCase):
         import copy
         fewer=copy.deepcopy(self.data);fewer['projects']=fewer['projects'][:-1]
         errors=docs.validate(fewer,docs.generated(fewer))
-        self.assertTrue(any('the banner shows 21 programs but the catalog has 20' in e for e in errors),errors)
+        self.assertTrue(any('the banner shows 20 programs but the catalog has 19' in e for e in errors),errors)
     def test_profile_readmes_are_valid_and_current(self):
         files=docs.generated(self.data)
         self.assertEqual(docs.validate(self.data,files),[])
