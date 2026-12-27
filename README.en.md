@@ -1,6 +1,6 @@
 <p align="right"><a href="README.ru.md">Русский</a> · <a href="README.md">Deutsch</a> · <a href="README.en.md">English</a></p>
 
-<a href="https://popovantondev.github.io/popovantondev/index-en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-en-dark.43624827.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-en-light.562be0e6.webp" width="880" alt="popovantondev — 14 applications for macOS and Windows"></picture></a>
+<a href="https://popovantondev.github.io/popovantondev/index-en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-en-dark.5a195473.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-en-light.5a01e389.webp" width="880" alt="popovantondev — 14 applications for macOS and Windows"></picture></a>
 
 I build desktop tools for studying, working with media and managing everyday tasks on macOS and Windows. The catalog currently lists 14 applications.
 

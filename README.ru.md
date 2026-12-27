@@ -1,6 +1,6 @@
 <p align="right"><a href="README.ru.md">Русский</a> · <a href="README.md">Deutsch</a> · <a href="README.en.md">English</a></p>
 
-<a href="https://popovantondev.github.io/popovantondev/index-ru.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-ru-dark.026a1151.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-ru-light.825b4d43.webp" width="880" alt="popovantondev — 14 приложений для macOS и Windows"></picture></a>
+<a href="https://popovantondev.github.io/popovantondev/index-ru.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-ru-dark.5f102fc6.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-ru-light.93b11001.webp" width="880" alt="popovantondev — 14 приложений для macOS и Windows"></picture></a>
 
 Разрабатываю приложения для учёбы, работы с медиа и повседневных задач на macOS и Windows. В каталоге сейчас 14 приложений.
 

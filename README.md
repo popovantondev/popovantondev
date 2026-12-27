@@ -1,6 +1,6 @@
 <p align="right"><a href="README.ru.md">Русский</a> · <a href="README.md">Deutsch</a> · <a href="README.en.md">English</a></p>
 
-<a href="https://popovantondev.github.io/popovantondev/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-de-dark.d944587f.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-de-light.65807c70.webp" width="880" alt="popovantondev — 14 Anwendungen für macOS und Windows"></picture></a>
+<a href="https://popovantondev.github.io/popovantondev/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-de-dark.edc604fb.webp"><img src="https://raw.githubusercontent.com/popovantondev/popovantondev/main/docs/readme/banner-de-light.f25bb292.webp" width="880" alt="popovantondev — 14 Anwendungen für macOS und Windows"></picture></a>
 
 Ich entwickle Desktop-Anwendungen fürs Lernen, für Medien und für alltägliche Aufgaben unter macOS und Windows. Im Katalog stehen derzeit 14 Anwendungen.
 

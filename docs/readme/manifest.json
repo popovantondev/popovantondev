@@ -5,11 +5,11 @@
    "kind": "banner",
    "lang": "ru",
    "theme": "light",
-   "path": "docs/readme/banner-ru-light.825b4d43.webp",
+   "path": "docs/readme/banner-ru-light.93b11001.webp",
    "width": 880,
    "height": 260,
    "alt": "popovantondev — 14 приложений для macOS и Windows",
-   "bytes": 45302
+   "bytes": 45550
   },
   {
    "kind": "demo-peakmp3",
@@ -165,11 +165,11 @@
    "kind": "banner",
    "lang": "de",
    "theme": "light",
-   "path": "docs/readme/banner-de-light.65807c70.webp",
+   "path": "docs/readme/banner-de-light.f25bb292.webp",
    "width": 880,
    "height": 260,
    "alt": "popovantondev — 14 Anwendungen für macOS und Windows",
-   "bytes": 45822
+   "bytes": 46578
   },
   {
    "kind": "demo-peakmp3",
@@ -325,11 +325,11 @@
    "kind": "banner",
    "lang": "en",
    "theme": "light",
-   "path": "docs/readme/banner-en-light.562be0e6.webp",
+   "path": "docs/readme/banner-en-light.5a01e389.webp",
    "width": 880,
    "height": 260,
    "alt": "popovantondev — 14 applications for macOS and Windows",
-   "bytes": 45356
+   "bytes": 45664
   },
   {
    "kind": "demo-peakmp3",
@@ -485,11 +485,11 @@
    "kind": "banner",
    "lang": "ru",
    "theme": "dark",
-   "path": "docs/readme/banner-ru-dark.026a1151.webp",
+   "path": "docs/readme/banner-ru-dark.5f102fc6.webp",
    "width": 880,
    "height": 260,
    "alt": "popovantondev — 14 приложений для macOS и Windows",
-   "bytes": 46046
+   "bytes": 46914
   },
   {
    "kind": "demo-peakmp3",
@@ -645,11 +645,11 @@
    "kind": "banner",
    "lang": "de",
    "theme": "dark",
-   "path": "docs/readme/banner-de-dark.d944587f.webp",
+   "path": "docs/readme/banner-de-dark.edc604fb.webp",
    "width": 880,
    "height": 260,
    "alt": "popovantondev — 14 Anwendungen für macOS und Windows",
-   "bytes": 45662
+   "bytes": 46474
   },
   {
    "kind": "demo-peakmp3",
@@ -805,11 +805,11 @@
    "kind": "banner",
    "lang": "en",
    "theme": "dark",
-   "path": "docs/readme/banner-en-dark.43624827.webp",
+   "path": "docs/readme/banner-en-dark.5a195473.webp",
    "width": 880,
    "height": 260,
    "alt": "popovantondev — 14 applications for macOS and Windows",
-   "bytes": 45056
+   "bytes": 45408
   },
   {
    "kind": "demo-peakmp3",
