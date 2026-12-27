@@ -22,7 +22,7 @@ def programs_word(n,l,c):
  return f'{n} {word}'
 
 KIT_VERSION=(Path(__file__).resolve().parents[1]/'assets'/'kit'/'KIT_VERSION').read_text(encoding='utf-8').strip()
-CATALOG_REV='r11'  # raise when assets/catalog.css or catalog.js change, so browsers drop the old copies
+CATALOG_REV='r12'  # raise when assets/catalog.css or catalog.js change, so browsers drop the old copies
 GITHUB='https://github.com/popovantondev'
 ORDER=('lernen','medien','werkzeuge','daten','spiele')
 ALL_LABEL={'ru':'Все','de':'Alle','en':'All'}
@@ -31,11 +31,6 @@ COPY={
  'ru':dict(eyebrow='ПРИЛОЖЕНИЯ ДЛЯ MACOS И WINDOWS',title='Ваши задачи. Нужные инструменты.',intro='Учёба, медиа, резервные копии и повседневная работа. Выберите программу — загрузка и руководство рядом.',all='Все программы',search='Найти программу',placeholder='Название или задача…',requirements='Требования и ограничения',count='программ',empty='Ничего не найдено. Измените поиск, категорию или платформу.',github='Открыть GitHub',browse='Выбрать программу',footer='Проверяйте требования перед загрузкой. Preview — предварительная версия; «Исходники» означает отсутствие готового пакета.',platform='Платформа',nav='Основная навигация',skip='К содержимому',search_label='Поиск по программам',search_text='Поиск',kbd='Ctrl K',theme='Сменить тему',categories='Категории',legal='Правовая информация',impressum='Impressum',datenschutz='Datenschutz'),
  'de':dict(eyebrow='ANWENDUNGEN FÜR MACOS UND WINDOWS',title='Ihre Aufgaben. Die passenden Werkzeuge.',intro='Lernen, Medien, Backups und alltägliche Arbeit. Anwendung auswählen — Download und Anleitung sind direkt dabei.',all='Alle Anwendungen',search='Anwendung suchen',placeholder='Name oder Aufgabe…',requirements='Voraussetzungen und Grenzen',count='Anwendungen',empty='Keine Ergebnisse. Suche, Kategorie oder Plattform ändern.',github='GitHub öffnen',browse='Anwendung auswählen',footer='Voraussetzungen vor dem Download prüfen. Preview ist eine Vorabversion; „Quellcode“ bedeutet, dass kein fertiges Paket verfügbar ist.',platform='Plattform',nav='Hauptnavigation',skip='Zum Inhalt',search_label='Programme durchsuchen',search_text='Suchen',kbd='Strg K',theme='Farbschema wechseln',categories='Kategorien',legal='Rechtliches',impressum='Impressum',datenschutz='Datenschutz'),
  'en':dict(eyebrow='APPLICATIONS FOR MACOS AND WINDOWS',title='Your tasks. The right tools.',intro='Study, media, backups and everyday work. Choose an application — downloads and guides are right beside it.',all='All applications',search='Find an application',placeholder='Name or task…',requirements='Requirements and limitations',count='applications',empty='No matches. Change your search, category or platform.',github='Open GitHub',browse='Explore applications',footer='Check requirements before downloading. Preview is an early release; “Source” means there is no ready-to-run package.',platform='Platform',nav='Main navigation',skip='Skip to content',search_label='Search programs',search_text='Search',kbd='Ctrl K',theme='Switch colour scheme',categories='Categories',legal='Legal',impressum='Impressum',datenschutz='Datenschutz')}
-
-PERMISSION_NOTICE={
- 'ru':'Только с разрешения всех участников — для каждой встречи.',
- 'de':'Nur mit Zustimmung aller Beteiligten — vor jeder Besprechung.',
- 'en':'Only with every participant’s permission — for each meeting.'}
 
 SITE='https://popovantondev.github.io/popovantondev/'
 MARQUEE={
@@ -146,7 +141,7 @@ def render(d,l,labels,status,actions,notes=()):
   category=d['catalog_categories'][p['repo']]
   stack=d['catalog_stacks'][p['repo']]
   keywords=' '.join([CATS[category][l],stack])
-  notice=f'<p class="collection-notice">{e(PERMISSION_NOTICE[l])}</p>' if p['repo']=='AppA' else ''
+  notice=''
   if shared.get(p['repo']):notice+=f'<p class="collection-notice">{e(shared[p["repo"]])}</p>'
   links=actions(p,l)
   site=next(url for kind,label,url in links if kind=='website')

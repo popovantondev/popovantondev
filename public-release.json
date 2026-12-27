@@ -3,88 +3,6 @@
   "repo": "popovantondev",
   "projects": [
     {
-      "schema_version": 1,
-      "name": "AppA",
-      "repo": "AppA",
-      "version": "0.1.0-preview.4",
-      "platform": "Windows 11 · x64",
-      "status": "preview",
-      "published": true,
-      "source_url": "https://github.com/popovantondev/AppA",
-      "tag": "v0.1.0-preview.4",
-      "release_url": "https://github.com/popovantondev/AppA/releases/tag/v0.1.0-preview.4",
-      "assets": [
-        {
-          "name": "AppA-0.1.0-preview.4-windows-x64.zip",
-          "size": 2290717,
-          "sha256": "9e6a7d7af72b2f5ca0b274e481fbb7600e20da1aad382c4a66bfb259cf016933",
-          "url": "https://github.com/popovantondev/AppA/releases/download/v0.1.0-preview.4/AppA-0.1.0-preview.4-windows-x64.zip"
-        },
-        {
-          "name": "SHA256SUMS.txt",
-          "size": 111,
-          "sha256": "da94374d2133ef1f2c314a3f20db58c4aac3a68a47970c83b4c7277f90aebcc1",
-          "url": "https://github.com/popovantondev/AppA/releases/download/v0.1.0-preview.4/SHA256SUMS.txt"
-        }
-      ],
-      "languages": [
-        "ru",
-        "de",
-        "en"
-      ],
-      "requirements": {
-        "ru": "Windows 11 x64, .NET Framework 4.8, Windows PowerShell и Teams Desktop с включёнными субтитрами. Python 3.10+, Pillow и NumPy — только для ручной очистки.",
-        "de": "Windows 11 x64, .NET Framework 4.8, Windows PowerShell und Teams Desktop mit Untertiteln. Python 3.10+, Pillow und NumPy nur für manuelle Bereinigung.",
-        "en": "Windows 11 x64, .NET Framework 4.8, Windows PowerShell and Teams Desktop with captions. Python 3.10+, Pillow and NumPy only for manual cleanup."
-      },
-      "collection": "First launch requires acknowledgement and opens the main window. Later launches collect automatically in the visible system tray; participant permission is required for every meeting.",
-      "navigation": {
-        "ru": {
-          "website": "https://popovantondev.github.io/AppA/index-ru.html",
-          "guide": "https://popovantondev.github.io/AppA/Guide-ru.html"
-        },
-        "de": {
-          "website": "https://popovantondev.github.io/AppA/index.html",
-          "guide": "https://popovantondev.github.io/AppA/Guide-de.html"
-        },
-        "en": {
-          "website": "https://popovantondev.github.io/AppA/index-en.html",
-          "guide": "https://popovantondev.github.io/AppA/Guide-en.html"
-        }
-      },
-      "requirements_detail": {
-        "main": [
-          ".NET Framework 4.8",
-          "Windows PowerShell",
-          "Teams Desktop with captions enabled",
-          "Writable local folder"
-        ],
-        "optional_cleanup": [
-          "Python 3.10+",
-          "Pillow",
-          "NumPy"
-        ]
-      },
-      "description": {
-        "ru": "Сохраняет субтитры Teams и снимки демонстрации в локальный архив с временными метками.",
-        "de": "Speichert Teams-Untertitel und Bilder der Bildschirmfreigabe lokal mit Zeitangaben.",
-        "en": "Saves Teams captions and shared-screen images to a local archive with timestamps."
-      },
-      "start": {
-        "ru": "Получите согласие всех участников. Распакуйте весь ZIP и запустите AppA.exe. Первый запуск: предупреждение и главное окно; следующие запуски — сбор в трее.",
-        "de": "Zustimmung aller Beteiligten einholen. Das gesamte ZIP entpacken und AppA.exe starten. Erster Start: Hinweis und Hauptfenster; spätere Starts: Erfassung im Infobereich.",
-        "en": "Obtain every participant’s consent. Extract the whole ZIP and run AppA.exe. First launch: notice and main window; later launches: collection in the tray."
-      },
-      "help_url": "https://popovantondev.github.io/AppA/Guide-{lang}.html",
-      "feedback_url": "https://github.com/popovantondev/AppA/issues/new",
-      "downloads": [
-        "AppA-0.1.0-preview.4-windows-x64.zip"
-      ],
-      "checksums": [
-        "SHA256SUMS.txt"
-      ]
-    },
-    {
       "name": "Telegram Media Sender",
       "version": "1.1.2",
       "platform": "macOS 13+ · Apple Silicon",
@@ -729,204 +647,6 @@
       ]
     },
     {
-      "name": "AppD",
-      "version": "2.4",
-      "platform": "Windows 11 · x64",
-      "tag": "v2.4",
-      "description": {
-        "ru": "Помогает следить за лекцией в Teams: локально обобщает субтитры и объясняет выбранный слайд.",
-        "de": "Begleitet Teams-Vorlesungen: fasst Untertitel lokal zusammen und erklärt eine ausgewählte Folie.",
-        "en": "Follow Teams lectures with local caption summaries and explanations of a selected slide."
-      },
-      "requirements": {
-        "ru": "Teams Desktop и совместимые драйверы; рекомендуются 32 ГБ RAM, внутренняя SSD и 25 ГБ свободного места для частей, ZIP и распаковки. EXE не подписан; проверка на втором чистом ПК не выполнена.",
-        "de": "Teams Desktop und kompatible Treiber; empfohlen: 32 GB RAM, interne SSD und 25 GB freier Platz für Teile, ZIP und Entpacken. EXE nicht signiert; Prüfung auf einem zweiten sauberen PC steht aus.",
-        "en": "Teams Desktop and compatible drivers; recommended: 32 GB RAM, internal SSD and 25 GB free for the parts, ZIP and extraction. EXE is unsigned; a second clean-PC check is pending."
-      },
-      "start": {
-        "ru": "Скачайте четыре части и JoinPortable.cmd в одну папку (всего около 5,8 ГБ). Запустите JoinPortable.cmd для проверки и сборки ZIP, распакуйте целиком и откройте AppD.exe.",
-        "de": "Vier Teile und JoinPortable.cmd in denselben Ordner herunterladen (etwa 5,8 GB). JoinPortable.cmd prüft und verbindet sie; ZIP vollständig entpacken und AppD.exe öffnen.",
-        "en": "Download all four parts and JoinPortable.cmd into one folder (about 5.8 GB). Run JoinPortable.cmd to verify and combine them, extract the entire ZIP and open AppD.exe."
-      },
-      "schema_version": 1,
-      "repo": "AppD",
-      "source_url": "https://github.com/popovantondev/AppD",
-      "readmes": {
-        "de": [
-          "README.md"
-        ],
-        "en": [
-          "README.en.md"
-        ],
-        "ru": [
-          "README.ru.md"
-        ]
-      },
-      "guides": {
-        "ru": "Guide-ru.html",
-        "de": "Guide-de.html",
-        "en": "Guide-en.html"
-      },
-      "help_url": "https://popovantondev.github.io/AppD/Guide-{lang}.html",
-      "feedback_url": "https://github.com/popovantondev/AppD/issues/new/choose",
-      "status": "preview",
-      "release_url": "https://github.com/popovantondev/AppD/releases/tag/v2.4",
-      "assets": [
-        {
-          "name": "JoinPortable.cmd",
-          "size": 1876,
-          "url": "https://github.com/popovantondev/AppD/releases/download/v2.4/JoinPortable.cmd"
-        },
-        {
-          "name": "AppD-2.4-Final-Portable.zip.part01",
-          "size": 1800000000,
-          "url": "https://github.com/popovantondev/AppD/releases/download/v2.4/AppD-2.4-Final-Portable.zip.part01"
-        },
-        {
-          "name": "AppD-2.4-Final-Portable.zip.part02",
-          "size": 1800000000,
-          "url": "https://github.com/popovantondev/AppD/releases/download/v2.4/AppD-2.4-Final-Portable.zip.part02"
-        },
-        {
-          "name": "AppD-2.4-Final-Portable.zip.part03",
-          "size": 1800000000,
-          "url": "https://github.com/popovantondev/AppD/releases/download/v2.4/AppD-2.4-Final-Portable.zip.part03"
-        },
-        {
-          "name": "AppD-2.4-Final-Portable.zip.part04",
-          "size": 384722535,
-          "url": "https://github.com/popovantondev/AppD/releases/download/v2.4/AppD-2.4-Final-Portable.zip.part04"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 641,
-          "url": "https://github.com/popovantondev/AppD/releases/download/v2.4/SHA256SUMS"
-        }
-      ],
-      "downloads": [
-        "JoinPortable.cmd",
-        "AppD-2.4-Final-Portable.zip.part01",
-        "AppD-2.4-Final-Portable.zip.part02",
-        "AppD-2.4-Final-Portable.zip.part03",
-        "AppD-2.4-Final-Portable.zip.part04"
-      ],
-      "checksums": [
-        "SHA256SUMS"
-      ],
-      "version_files": [
-        {
-          "path": "version.json",
-          "pattern": "\"version\"\\s*:\\s*\"([^\"]+)\""
-        }
-      ]
-    },
-    {
-      "name": "AppF",
-      "version": "0.1.0",
-      "platform": "macOS 13+ · Apple Silicon",
-      "tag": null,
-      "description": {
-        "ru": "Организует учебные материалы по датам, извлекает аудио и готовит порядок публикации для Telegram Media Sender.",
-        "de": "Ordnet Lernmaterial nach Datum, extrahiert Audio und bereitet die Reihenfolge für Telegram Media Sender vor.",
-        "en": "Organize study materials by date, extract audio and prepare a publication order for Telegram Media Sender."
-      },
-      "requirements": {
-        "ru": "Ранняя разработка: доступны исходники, готового установочного пакета нет. Python 3.12; локальная модель и движок для подсказок заголовков устанавливаются отдельно.",
-        "de": "Frühe Entwicklung: nur Quellcode, kein fertiges Installationspaket. Python 3.12; lokales Modell und Engine für Titelvorschläge separat einrichten.",
-        "en": "Early development: source only, no ready-to-install package. Python 3.12; set up the local model and engine separately for title suggestions."
-      },
-      "start": {
-        "ru": "Откройте руководство запуска из исходников. Программа сама не отправляет материалы в Telegram.",
-        "de": "Die Anleitung zum Start aus dem Quellcode lesen. Die App sendet selbst keine Materialien an Telegram.",
-        "en": "Follow the source setup guide. This app does not send materials to Telegram itself."
-      },
-      "schema_version": 1,
-      "repo": "AppF",
-      "source_url": "https://github.com/popovantondev/AppF",
-      "readmes": {
-        "en": [
-          "README.en.md"
-        ],
-        "de": [
-          "README.md"
-        ],
-        "ru": [
-          "README.ru.md"
-        ]
-      },
-      "guides": {
-        "ru": "Guide-ru.html",
-        "de": "Guide-de.html",
-        "en": "Guide-en.html"
-      },
-      "help_url": "https://popovantondev.github.io/AppF/Guide-{lang}.html",
-      "feedback_url": "https://github.com/popovantondev/AppF/issues/new/choose",
-      "status": "source",
-      "release_url": null,
-      "assets": [],
-      "downloads": [],
-      "checksums": [],
-      "version_files": [
-        {
-          "path": "pyproject.toml",
-          "pattern": "^version\\s*=\\s*\"([^\"]+)\""
-        }
-      ]
-    },
-    {
-      "name": "AppC",
-      "version": "5.5.0",
-      "platform": "macOS 15+ · Apple Silicon",
-      "tag": null,
-      "description": {
-        "ru": "Проверяет поддерживаемые медиассылки и позволяет выбрать разрешённую загрузку или запись трансляции.",
-        "de": "Prüft unterstützte Medienlinks und ermöglicht erlaubte Downloads oder die Aufzeichnung unterstützter Streams.",
-        "en": "Inspect supported media links and select authorized downloads or supported stream recordings."
-      },
-      "requirements": {
-        "ru": "Только исходники: распространение готового приложения пока не согласовано по сторонним компонентам. Сохраняйте только материалы, на которые у вас есть право.",
-        "de": "Nur Quellcode: Freigabe der gebündelten Fremdkomponenten für eine App-Veröffentlichung steht aus. Nur berechtigte Medien speichern.",
-        "en": "Source only: redistribution clearance for bundled third-party components is pending. Save only media you are authorized to keep."
-      },
-      "start": {
-        "ru": "Откройте документацию и статус распространения. Готовый DMG или ZIP приложения сейчас не предлагается.",
-        "de": "Dokumentation und Veröffentlichungsstatus lesen. Derzeit wird kein fertiges App-DMG oder ZIP angeboten.",
-        "en": "Read the documentation and release status. No ready-to-use app DMG or ZIP is offered."
-      },
-      "schema_version": 1,
-      "repo": "appc",
-      "source_url": "https://github.com/popovantondev/appc",
-      "readmes": {
-        "en": [
-          "README.en.md"
-        ],
-        "de": [
-          "README.md"
-        ],
-        "ru": [
-          "README.ru.md"
-        ]
-      },
-      "guides": {
-        "ru": "Guide-ru.html",
-        "de": "Guide-de.html",
-        "en": "Guide-en.html"
-      },
-      "help_url": "https://popovantondev.github.io/appc/Guide-{lang}.html",
-      "feedback_url": "https://github.com/popovantondev/appc/issues/new/choose",
-      "status": "source",
-      "release_url": null,
-      "assets": [],
-      "downloads": [],
-      "checksums": [],
-      "version_files": [
-        {
-          "path": "VERSION",
-          "pattern": "^\\s*(\\S+)\\s*$"
-        }
-      ]
-    },
-    {
       "schema_version": 1,
       "name": "GitHubSync",
       "repo": "GitHubSync",
@@ -1089,254 +809,38 @@
     },
     {
       "schema_version": 1,
-      "name": "AppB",
-      "repo": "AppB",
-      "version": "3.0.5",
-      "platform": "Windows 11 · x64",
-      "source_url": "https://github.com/popovantondev/AppB",
-      "status": "preview",
-      "tag": "v3.0.5",
-      "release_url": "https://github.com/popovantondev/AppB/releases/tag/v3.0.5",
-      "assets": [
-        {
-          "name": "ffmpeg-9.0.2-corresponding-source.zip",
-          "size": 24548869,
-          "sha256": "99d9704cd20ddb6658139af3f411fccfdfbd5758ffe3daba745644f9fca59289",
-          "url": "https://github.com/popovantondev/AppB/releases/download/v3.0.5/ffmpeg-9.0.2-corresponding-source.zip"
-        },
-        {
-          "name": "SHA256SUMS.txt",
-          "size": 383,
-          "sha256": "4276db1348a3107d56b2edf3089016a77fdcc48b8ab1919f9214d9eefd514ae3",
-          "url": "https://github.com/popovantondev/AppB/releases/download/v3.0.5/SHA256SUMS.txt"
-        },
-        {
-          "name": "AppB-3.0.5-Setup.exe",
-          "size": 27994112,
-          "sha256": "e74e88b5638f175e97796d59d44b6ae677ff8da2fa2a312a08a67d45d5c76268",
-          "url": "https://github.com/popovantondev/AppB/releases/download/v3.0.5/AppB-3.0.5-Setup.exe"
-        },
-        {
-          "name": "AppB-3.0.5-source.zip",
-          "size": 442580,
-          "sha256": "6591aac2d910ceb3a38c9206a9c483dcb6da2a6758e38160fb1c9624f7315fc7",
-          "url": "https://github.com/popovantondev/AppB/releases/download/v3.0.5/AppB-3.0.5-source.zip"
-        },
-        {
-          "name": "AppB-3.0.5-win-x64.zip",
-          "size": 27797540,
-          "sha256": "0b88fff1985858d467e14c316c66702353159320a6a5a77d0dda711b1cf6097e",
-          "url": "https://github.com/popovantondev/AppB/releases/download/v3.0.5/AppB-3.0.5-win-x64.zip"
-        }
-      ],
-      "downloads": [
-        "AppB-3.0.5-Setup.exe",
-        "AppB-3.0.5-win-x64.zip"
-      ],
-      "checksums": [
-        "SHA256SUMS.txt"
-      ],
-      "description": {
-        "ru": "Учебный проект записи системного звука Windows: управление в трее, резервный WAV и проверка итоговых файлов.",
-        "de": "Lernprojekt zur Aufnahme von Windows-Systemaudio mit Tray-Steuerung, WAV-Sicherung und Prüfung fertiger Dateien.",
-        "en": "Educational Windows system-audio recording project with tray controls, WAV backup and verified final files."
-      },
-      "requirements": {
-        "ru": "Windows 11 x64, .NET Framework 4.8, доступная для записи папка и устройство вывода. Автономный Setup и portable включают FFmpeg, исходники и лицензии. Без администратора.",
-        "de": "Windows 11 x64, .NET Framework 4.8, beschreibbarer Ordner und Ausgabegerät. Offline-Setup und Portable enthalten FFmpeg, Quellen und Lizenzen. Ohne Administratorrechte.",
-        "en": "Windows 11 x64, .NET Framework 4.8, a writable folder and output device. Offline Setup and portable include FFmpeg, sources and notices. No administrator rights."
-      },
-      "start": {
-        "ru": "Проверьте SHA-256 и запустите установщик без администратора. Он не запускает запись; последующий запуск AppB из «Пуска» начинает запись после проверок.",
-        "de": "SHA-256 prüfen und Setup ohne Administratorrechte öffnen. Setup startet keine Aufnahme; der spätere Start im Startmenü nimmt nach Prüfungen auf.",
-        "en": "Verify SHA-256 and run setup without administrator rights. Setup does not start capture; launching AppB from Start later begins recording after checks."
-      },
-      "readmes": {
-        "en": [
-          "README.en.md"
-        ],
-        "de": [
-          "README.md"
-        ],
-        "ru": [
-          "README.ru.md"
-        ]
-      },
-      "guides": {
-        "ru": "Guide-ru.html",
-        "de": "Guide-de.html",
-        "en": "Guide-en.html"
-      },
-      "help_url": "https://popovantondev.github.io/AppB/Guide-{lang}.html",
-      "feedback_url": "https://github.com/popovantondev/AppB/issues/new/choose"
-    },
-    {
-      "schema_version": 1,
-      "name": "AppE",
-      "repo": "AppE",
-      "version": "2.6.0",
-      "platform": "Windows 7 SP1 / 10 / 11 · x86 / x64",
-      "status": "preview",
-      "tag": "v2.6.0",
-      "source_url": "https://github.com/popovantondev/AppE",
-      "release_url": "https://github.com/popovantondev/AppE/releases/tag/v2.6.0",
-      "description": {
-        "en": "Save YouTube video and audio on Windows. Choose the buttons you want; download original streams while the video stays paused.",
-        "ru": "Загрузка видео и звука YouTube в Windows. Оставь нужные кнопки и сохраняй исходные потоки, пока видео стоит на паузе.",
-        "de": "YouTube-Videos und Audio unter Windows speichern. Gewünschte Schaltflächen wählen und Originalstreams laden, während das Video pausiert bleibt."
-      },
-      "requirements": {
-        "en": "Originally created for Windows 7 and low-powered computers. The native component targets .NET Framework 3.5 / CLR2, with configured CLR4 fallback for modern Windows. Windows 10/11 and compatible older/newer Chromium browsers are intended targets; see the exact test matrix.",
-        "ru": "Первоначально создан для Windows 7 и слабых компьютеров. Локальный компонент использует .NET Framework 3.5 / CLR2; для современных Windows предусмотрен запуск через CLR4. Рассчитан также на Windows 10/11 и совместимые старые/новые Chromium-браузеры. Реальные проверки перечислены отдельно.",
-        "de": "Ursprünglich für Windows 7 und schwache Rechner entwickelt. Die lokale Komponente zielt auf .NET Framework 3.5 / CLR2; für moderne Windows-Versionen ist CLR4-Fallback konfiguriert. Auch Windows 10/11 und kompatible ältere/neuere Chromium-Browser sind vorgesehen. Tatsächliche Tests sind getrennt aufgeführt."
-      },
-      "start": {
-        "ru": "Запустите общий Setup.exe. Подключите расширение через мастер в каждом профиле браузера. Инструкции включены в полный ZIP и меню расширения.",
-        "de": "Gemeinsames Setup.exe starten. Erweiterung pro Browserprofil mit dem Assistenten verbinden. Anleitungen im vollständigen ZIP und Erweiterungsmenü.",
-        "en": "Run the combined Setup.exe. Connect the extension in each browser profile with the wizard. Guides are included in the full ZIP and extension menu."
-      },
-      "readmes": {
-        "en": [
-          "README.en.md"
-        ],
-        "ru": [
-          "README.ru.md"
-        ],
-        "de": [
-          "README.md"
-        ]
-      },
-      "guides": {
-        "en": "Guide-en.html",
-        "ru": "Guide-ru.html",
-        "de": "Guide-de.html"
-      },
-      "help_url": "https://popovantondev.github.io/AppE/Guide-{lang}.html",
-      "feedback_url": "https://github.com/popovantondev/AppE/issues/new/choose",
-      "assets": [
-        {
-          "name": "AppE-PeakMP3-2.6.0-Preview-Setup.exe",
-          "url": "https://github.com/popovantondev/AppE/releases/download/v2.6.0/AppE-PeakMP3-2.6.0-Preview-Setup.exe",
-          "size": 40493075,
-          "sha256": "0866f897810e7524f49585d13370166935805a9f45381986dd90c3b3a3096be7"
-        },
-        {
-          "name": "AppE-PeakMP3-2.6.0-Preview-FULL.zip",
-          "url": "https://github.com/popovantondev/AppE/releases/download/v2.6.0/AppE-PeakMP3-2.6.0-Preview-FULL.zip",
-          "size": 82344237,
-          "sha256": "969f67a69b82ed1d2ba3905ed007a8131e2e5a232ebfeef5f978cb4e6952d5d4"
-        },
-        {
-          "name": "AppE-PeakMP3-2.6.0-Preview-SOURCES.zip",
-          "url": "https://github.com/popovantondev/AppE/releases/download/v2.6.0/AppE-PeakMP3-2.6.0-Preview-SOURCES.zip",
-          "size": 32474299,
-          "sha256": "d1dc502d16ce77c98c96b311bf200b24a20ccbf8eed0d2af3125686876b874ea"
-        },
-        {
-          "name": "AppE-2.6.0-FFmpeg-Corresponding-Sources.zip",
-          "url": "https://github.com/popovantondev/AppE/releases/download/v2.6.0/AppE-2.6.0-FFmpeg-Corresponding-Sources.zip",
-          "size": 11636071,
-          "sha256": "dd1316f340a43cf48ce6276ef80209e1aa0025ef736ed9dbac4f7ec6e0b78950"
-        },
-        {
-          "name": "SHA256SUMS.txt",
-          "url": "https://github.com/popovantondev/AppE/releases/download/v2.6.0/SHA256SUMS.txt",
-          "size": 476,
-          "sha256": "a4dc8063e98e1e1091260e20dfaf24c1f6116544d48337ac13e2c7d15b2d330e"
-        }
-      ],
-      "downloads": [
-        "AppE-PeakMP3-2.6.0-Preview-Setup.exe",
-        "AppE-PeakMP3-2.6.0-Preview-FULL.zip",
-        "AppE-PeakMP3-2.6.0-Preview-SOURCES.zip",
-        "AppE-2.6.0-FFmpeg-Corresponding-Sources.zip"
-      ],
-      "checksums": [
-        "SHA256SUMS.txt"
-      ],
-      "languages": [
-        "ru",
-        "de",
-        "en"
-      ],
-      "navigation": {
-        "ru": {
-          "website": "https://popovantondev.github.io/AppE/index-ru.html",
-          "guide": "https://popovantondev.github.io/AppE/Guide-ru.html"
-        },
-        "de": {
-          "website": "https://popovantondev.github.io/AppE/index.html",
-          "guide": "https://popovantondev.github.io/AppE/Guide-de.html"
-        },
-        "en": {
-          "website": "https://popovantondev.github.io/AppE/index-en.html",
-          "guide": "https://popovantondev.github.io/AppE/Guide-en.html"
-        }
-      },
-      "version_files": [
-        {
-          "path": "extension/manifest.json",
-          "pattern": "\"version\"\\s*:\\s*\"([^\"]+)\""
-        },
-        {
-          "path": "SOURCE/Host.cs",
-          "pattern": "AssemblyVersion\\(\"(\\d+\\.\\d+\\.\\d+)\\.0\"\\)"
-        }
-      ],
-      "known_limitations": {
-        "en": "Preview limitation: YouTube may require session verification (attestation required) and stop an original-quality download. No playback fallback or complete-download guarantee is provided.",
-        "ru": "Ограничение Preview: YouTube может потребовать подтверждение сеанса (attestation required) и остановить загрузку исходного качества. Автоматического перехода к просмотру нет; загрузка целого ролика не гарантируется.",
-        "de": "Preview-Einschränkung: YouTube kann eine Sitzungsbestätigung verlangen (attestation required) und den Originaldownload abbrechen. Kein automatischer Wiedergabemodus und keine Garantie vollständiger Downloads."
-      },
-      "desktop_version": "0.16.0",
-      "publication": "Published Preview; shared installer also contains PeakMP3 0.16.0.",
-      "runtime_target": "Windows 7 SP1 x86, SSE2, .NET 3.5 / CLR2; configured CLR4 fallback",
-      "bundled_applications": {
-        "AppE": "2.6.0",
-        "PeakMP3": "0.16.0"
-      }
-    },
-    {
-      "schema_version": 1,
       "platform": "Windows 7 SP1 / 10 / 11 · x86 / x64",
       "status": "preview",
       "assets": [
         {
-          "name": "AppE-PeakMP3-2.6.0-Preview-Setup.exe",
-          "url": "https://github.com/popovantondev/AppE/releases/download/v2.6.0/AppE-PeakMP3-2.6.0-Preview-Setup.exe",
-          "size": 40493075,
-          "sha256": "0866f897810e7524f49585d13370166935805a9f45381986dd90c3b3a3096be7"
+          "name": "PeakMP3-0.16.1-Setup.exe",
+          "url": "https://github.com/popovantondev/PeakMP3/releases/download/v0.16.1/PeakMP3-0.16.1-Setup.exe",
+          "size": 7937180,
+          "sha256": "b97175fca7e4656645041cebc7065fda4ef2781f622f5185fbe1305a04cb6301"
         },
         {
-          "name": "AppE-PeakMP3-2.6.0-Preview-FULL.zip",
-          "url": "https://github.com/popovantondev/AppE/releases/download/v2.6.0/AppE-PeakMP3-2.6.0-Preview-FULL.zip",
-          "size": 82344237,
-          "sha256": "969f67a69b82ed1d2ba3905ed007a8131e2e5a232ebfeef5f978cb4e6952d5d4"
+          "name": "PeakMP3-0.16.1-Portable.zip",
+          "url": "https://github.com/popovantondev/PeakMP3/releases/download/v0.16.1/PeakMP3-0.16.1-Portable.zip",
+          "size": 6603663,
+          "sha256": "4fe9f443f340944e06214b603d0d3b2462e85728579ea1d0c7b78ceb2fc7caf9"
         },
         {
-          "name": "AppE-PeakMP3-2.6.0-Preview-SOURCES.zip",
-          "url": "https://github.com/popovantondev/AppE/releases/download/v2.6.0/AppE-PeakMP3-2.6.0-Preview-SOURCES.zip",
-          "size": 32474299,
-          "sha256": "d1dc502d16ce77c98c96b311bf200b24a20ccbf8eed0d2af3125686876b874ea"
-        },
-        {
-          "name": "AppE-2.6.0-FFmpeg-Corresponding-Sources.zip",
-          "url": "https://github.com/popovantondev/AppE/releases/download/v2.6.0/AppE-2.6.0-FFmpeg-Corresponding-Sources.zip",
-          "size": 11636071,
-          "sha256": "dd1316f340a43cf48ce6276ef80209e1aa0025ef736ed9dbac4f7ec6e0b78950"
+          "name": "PeakMP3-0.16.1-FFmpeg-Sources.zip",
+          "url": "https://github.com/popovantondev/PeakMP3/releases/download/v0.16.1/PeakMP3-0.16.1-FFmpeg-Sources.zip",
+          "size": 11630305,
+          "sha256": "38380b6e13af33bc0d60df2db2385abd54f8268e6c8d1f3cb50f0047e325ebbb"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/popovantondev/AppE/releases/download/v2.6.0/SHA256SUMS.txt",
-          "size": 476,
-          "sha256": "a4dc8063e98e1e1091260e20dfaf24c1f6116544d48337ac13e2c7d15b2d330e"
+          "url": "https://github.com/popovantondev/PeakMP3/releases/download/v0.16.1/SHA256SUMS.txt",
+          "size": 285,
+          "sha256": "6a182b24e2aa57599060521e33866b827bac330f5174e4c2972f1e2989455ef5"
         }
       ],
       "downloads": [
-        "AppE-PeakMP3-2.6.0-Preview-Setup.exe",
-        "AppE-PeakMP3-2.6.0-Preview-FULL.zip",
-        "AppE-PeakMP3-2.6.0-Preview-SOURCES.zip",
-        "AppE-2.6.0-FFmpeg-Corresponding-Sources.zip"
+        "PeakMP3-0.16.1-Setup.exe",
+        "PeakMP3-0.16.1-Portable.zip",
+        "PeakMP3-0.16.1-FFmpeg-Sources.zip"
       ],
       "checksums": [
         "SHA256SUMS.txt"
@@ -1349,34 +853,24 @@
       "runtime_target": "Windows 7 SP1 x86, SSE2, .NET 3.5 / CLR2; configured CLR4 fallback",
       "name": "PeakMP3",
       "repo": "PeakMP3",
-      "version": "0.16.0",
-      "tag": null,
+      "version": "0.16.1",
+      "tag": "v0.16.1",
       "source_url": "https://github.com/popovantondev/PeakMP3",
-      "release_url": "https://github.com/popovantondev/AppE/releases/tag/v2.6.0",
-      "shared_distribution": {
-        "repo": "AppE",
-        "version": "2.6.0",
-        "tag": "v2.6.0",
-        "release_url": "https://github.com/popovantondev/AppE/releases/tag/v2.6.0",
-        "application_versions": {
-          "PeakMP3": "0.16.0",
-          "AppE": "2.6.0"
-        }
-      },
+      "release_url": "https://github.com/popovantondev/PeakMP3/releases/tag/v0.16.1",
       "description": {
-        "ru": "Аналоговый интерфейс, регулировка плотности звука, сравнение A/B и сохранение MP3 320. Работает с локальными аудиофайлами и AAC из AppE.",
-        "de": "Analoge Oberfläche, Audiodichte, A/B-Vergleich und MP3-320-Export. Für lokale Audiodateien und AAC aus AppE.",
-        "en": "Vintage controls, audio density, A/B comparison and MP3 320 export. Works with local audio and AAC handed over by AppE."
+        "ru": "Аналоговый интерфейс, регулировка плотности звука, сравнение A/B и сохранение MP3 320. Работает с локальными аудиофайлами AAC, MP3, WAV и FLAC.",
+        "de": "Analoge Oberfläche, Audiodichte, A/B-Vergleich und MP3-320-Export. Für lokale Audiodateien in AAC, MP3, WAV und FLAC.",
+        "en": "Vintage controls, audio density, A/B comparison and MP3 320 export. Works with local AAC, MP3, WAV and FLAC files."
       },
       "requirements": {
-        "ru": "Windows 7 SP1 x86 с SSE2 — обязательная цель; .NET Framework 3.5 / CLR2 с настроенным переходом на CLR4. Подтверждена пользователем работа на Windows 7 и 11; Windows 10 отдельно не проверена. MP3-кодирование может давать истинные пики выше 0 dBTP. Общий установщик размещён в выпуске AppE 2.6.0.",
-        "de": "Windows 7 SP1 x86 mit SSE2 ist das Ziel; .NET Framework 3.5 / CLR2 mit CLR4-Fallback. Anwender bestätigt Windows 7 und 11; Windows 10 wurde nicht separat geprüft. MP3-Kodierung kann True Peaks über 0 dBTP erzeugen. Gemeinsames Setup im Release AppE 2.6.0.",
-        "en": "Targets Windows 7 SP1 x86 with SSE2; .NET Framework 3.5 / CLR2 with CLR4 fallback. User reports Windows 7 and 11 working; Windows 10 was not separately tested. MP3 encoding may produce true peaks above 0 dBTP. Shared installer is hosted in AppE 2.6.0."
+        "ru": "Windows 7 SP1 x86 с SSE2 — обязательная цель; .NET Framework 3.5 / CLR2 с настроенным переходом на CLR4. Пользователь подтвердил работу версии 0.16.0 на Windows 7 и 11; 0.16.1 проверена только автоматически, на Windows Server 2025. MP3-кодирование может давать истинные пики выше 0 dBTP.",
+        "de": "Windows 7 SP1 x86 mit SSE2 ist das Ziel; .NET Framework 3.5 / CLR2 mit CLR4-Fallback. Anwender bestätigt Version 0.16.0 unter Windows 7 und 11; 0.16.1 wurde nur automatisch unter Windows Server 2025 geprüft. MP3-Kodierung kann True Peaks über 0 dBTP erzeugen.",
+        "en": "Targets Windows 7 SP1 x86 with SSE2; .NET Framework 3.5 / CLR2 with CLR4 fallback. User reports version 0.16.0 working on Windows 7 and 11; 0.16.1 was tested automatically on Windows Server 2025 only. MP3 encoding may produce true peaks above 0 dBTP."
       },
       "start": {
-        "ru": "Установите общий комплект и запустите PeakMP3. Перетащите аудиофайлы, выберите плотность и сравните A/B. Расширение нужно только для передачи AAC из браузера.",
-        "de": "Gemeinsames Paket installieren und PeakMP3 starten. Audiodateien hineinziehen, Dichte wählen und A/B vergleichen. Die Erweiterung wird nur für AAC aus dem Browser benötigt.",
-        "en": "Install the shared package and open PeakMP3. Drop audio files, choose density and compare A/B. The extension is only needed for browser AAC handoff."
+        "ru": "Установите PeakMP3 или распакуйте portable-ZIP. Перетащите аудиофайлы, выберите плотность и сравните A/B.",
+        "de": "PeakMP3 installieren oder das Portable-ZIP entpacken. Audiodateien hineinziehen, Dichte wählen und A/B vergleichen.",
+        "en": "Install PeakMP3 or extract the portable ZIP. Drop audio files, choose density and compare A/B."
       },
       "readmes": {
         "en": [
@@ -1585,21 +1079,14 @@
     "Kaktus-Backup-Sync": "assets/app-icons/Kaktus-Backup-Sync.png",
     "HotspotControl": "assets/app-icons/HotspotControl.ico",
     "MegaProg": "assets/app-icons/MegaProg.svg",
-    "AppD": "assets/app-icons/AppD.png",
-    "appc": "assets/app-icons/appc.png",
-    "AppF": "assets/app-icons/AppF.svg",
     "GitHubSync": "assets/app-icons/GitHubSync.png",
     "VirtualPianoArranger": "assets/app-icons/VirtualPianoArranger.png",
-    "AppB": "assets/app-icons/AppB.png",
-    "AppA": "assets/app-icons/AppA.png",
-    "AppE": "assets/app-icons/AppE.png",
     "PeakMP3": "assets/app-icons/PeakMP3.svg",
     "Kartoteka": "assets/app-icons/Kartoteka.svg",
     "LektienPlayer": "assets/icons/lektien-player.png",
     "mission-praktikum": "assets/app-icons/mission-praktikum.svg"
   },
   "catalog_categories": {
-    "AppA": "lernen",
     "TelegramMediaSender": "werkzeuge",
     "AnkiSound": "lernen",
     "LectureTranslate": "lernen",
@@ -1608,20 +1095,14 @@
     "Kaktus-Backup-Sync": "daten",
     "HotspotControl": "werkzeuge",
     "MegaProg": "werkzeuge",
-    "AppD": "lernen",
-    "AppF": "daten",
-    "appc": "medien",
     "GitHubSync": "daten",
     "VirtualPianoArranger": "medien",
-    "AppB": "medien",
-    "AppE": "medien",
     "PeakMP3": "medien",
     "Kartoteka": "daten",
     "LektienPlayer": "lernen",
     "mission-praktikum": "spiele"
   },
   "catalog_stacks": {
-    "AppA": "C# · WPF",
     "TelegramMediaSender": "Python · PySide6",
     "AnkiSound": "Python · Swift",
     "LectureTranslate": "Swift · SwiftUI",
@@ -1630,24 +1111,14 @@
     "Kaktus-Backup-Sync": "C# · .NET · WPF",
     "HotspotControl": "C# · .NET · WPF",
     "MegaProg": "Python · PySide6",
-    "AppD": "Python · JavaScript",
-    "AppF": "Python · PySide6",
-    "appc": "Swift · Python",
     "GitHubSync": "C# · WPF",
     "VirtualPianoArranger": "Python · PySide6",
-    "AppB": "C# · PowerShell",
-    "AppE": "C# · JavaScript",
     "PeakMP3": "C# · .NET",
     "Kartoteka": "Rust · egui · SQLite",
     "LektienPlayer": "Swift · SwiftUI",
     "mission-praktikum": "JavaScript · Babylon.js"
   },
   "catalog_websites": {
-    "AppA": {
-      "ru": "https://popovantondev.github.io/AppA/index-ru.html",
-      "de": "https://popovantondev.github.io/AppA/index.html",
-      "en": "https://popovantondev.github.io/AppA/index-en.html"
-    },
     "TelegramMediaSender": {
       "ru": "https://popovantondev.github.io/TelegramMediaSender/index-ru.html",
       "de": "https://popovantondev.github.io/TelegramMediaSender/index.html",
@@ -1688,21 +1159,6 @@
       "de": "https://popovantondev.github.io/MegaProg/index.html",
       "en": "https://popovantondev.github.io/MegaProg/index-en.html"
     },
-    "AppD": {
-      "ru": "https://popovantondev.github.io/AppD/index-ru.html",
-      "de": "https://popovantondev.github.io/AppD/index.html",
-      "en": "https://popovantondev.github.io/AppD/index-en.html"
-    },
-    "AppF": {
-      "ru": "https://popovantondev.github.io/AppF/index-ru.html",
-      "de": "https://popovantondev.github.io/AppF/index.html",
-      "en": "https://popovantondev.github.io/AppF/index-en.html"
-    },
-    "appc": {
-      "ru": "https://popovantondev.github.io/appc/index-ru.html",
-      "de": "https://popovantondev.github.io/appc/index.html",
-      "en": "https://popovantondev.github.io/appc/index-en.html"
-    },
     "GitHubSync": {
       "ru": "https://popovantondev.github.io/GitHubSync/index-ru.html",
       "de": "https://popovantondev.github.io/GitHubSync/index.html",
@@ -1712,16 +1168,6 @@
       "ru": "https://popovantondev.github.io/VirtualPianoArranger/index-ru.html",
       "de": "https://popovantondev.github.io/VirtualPianoArranger/index.html",
       "en": "https://popovantondev.github.io/VirtualPianoArranger/index-en.html"
-    },
-    "AppB": {
-      "ru": "https://popovantondev.github.io/AppB/index-ru.html",
-      "de": "https://popovantondev.github.io/AppB/index.html",
-      "en": "https://popovantondev.github.io/AppB/index-en.html"
-    },
-    "AppE": {
-      "ru": "https://popovantondev.github.io/AppE/index-ru.html",
-      "de": "https://popovantondev.github.io/AppE/index.html",
-      "en": "https://popovantondev.github.io/AppE/index-en.html"
     },
     "PeakMP3": {
       "ru": "https://popovantondev.github.io/PeakMP3/index-ru.html",

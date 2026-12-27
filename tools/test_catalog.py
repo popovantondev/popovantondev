@@ -104,7 +104,7 @@ class CatalogTests(unittest.TestCase):
                     self.assertTrue(alt.startswith(p['name'].replace('&', '&amp;') + ' — ') or lang == 'ru', (name, alt))
                 seen += [p['repo'] for p in expected]
             self.assertEqual(sorted(seen), sorted(p['repo'] for p in self.data['projects'] + games), name)
-            self.assertEqual(len(seen), 19 + len(games), name)
+            self.assertEqual(len(seen), 13 + len(games), name)
 
     def test_program_count_comes_from_the_catalog_not_from_the_text(self):
         import copy
@@ -122,12 +122,12 @@ class CatalogTests(unittest.TestCase):
             self.assertEqual(apps_count(21, 'ru'), '21 приложение')
             self.assertEqual(apps_count(22, 'ru'), '22 приложения')
             page = docs.catalog(fewer, lang)
-            self.assertIn('18 ' + word, page)
-            self.assertNotIn('19 ' + word, page)
-            # The banner picture still says 20 until it is rebuilt (validate reports that); the text must already say 18.
+            self.assertIn('12 ' + word, page)
+            self.assertNotIn('13 ' + word, page)
+            # The banner picture still says 14 until it is rebuilt (validate reports that); the text must already say 12.
             readme = re.sub(r'<picture>.*?</picture>', '', docs.profile_readme(fewer, lang))
-            self.assertIn('18 ' + word, readme)
-            self.assertNotIn('19 ' + word, readme)
+            self.assertIn('12 ' + word, readme)
+            self.assertNotIn('13 ' + word, readme)
             self.assertNotIn('card-' + gone + '-', readme)
 
     def test_readme_table_names_open_the_program_site_and_source_is_separate(self):
@@ -169,14 +169,14 @@ class CatalogTests(unittest.TestCase):
             hidden = [a for t, a in ts if t == 'div' and a.get('aria-hidden') == 'true']
             self.assertEqual(len(hidden), 2, name)
             links = [a for t, a in ts if t == 'a']
-            self.assertEqual(len(links), 38, name)
+            self.assertEqual(len(links), 26, name)
             live = [a for a in links if a.get('tabindex') != '-1']
             copies = [a for a in links if a.get('tabindex') == '-1']
-            self.assertEqual(len(live), 19, name)
-            self.assertEqual(len(copies), 19, name)
+            self.assertEqual(len(live), 13, name)
+            self.assertEqual(len(copies), 13, name)
             expected = {self.data['catalog_websites'][p['repo']][lang] for p in self.data['projects']}
             self.assertEqual({a['href'] for a in live}, expected, name)
-            self.assertEqual(len(expected), 19, name)
+            self.assertEqual(len(expected), 13, name)
 
     def test_marquee_pauses_on_hover_and_focus_and_respects_reduced_motion(self):
         css = (ROOT / 'assets' / 'catalog.css').read_text(encoding='utf-8')

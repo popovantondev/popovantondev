@@ -176,7 +176,7 @@ class RealProfileDataTests(unittest.TestCase):
         d = json.loads((ROOT / 'public-release.json').read_text(encoding='utf-8'))
         items, _ = read_programs(KIT / 'programs.js')
         self.assertEqual([i['repo'] for i in items], [p['repo'] for p in d['projects']])
-        self.assertEqual(len(items), 19)
+        self.assertEqual(len(items), 13)
         self.assertIn('VirtualPianoArranger', [i['repo'] for i in items])
         for i in items:
             self.assertIn(i['category'], ('lernen', 'medien', 'werkzeuge', 'daten'), i['repo'])
